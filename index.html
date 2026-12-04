@@ -1,0 +1,2362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141414" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="EIDOS 1944" />
+  <meta name="format-detection" content="telephone=no, email=no, address=no" />
+  <title>EIDOS 历史战地通讯特刊｜断与连：太平洋棋盘下的 1944 印缅十战与怒江纪行</title>
+  <meta name="description" content="以范长江战地通讯笔法重写的1944印缅与滇西战局历史图文电子杂志，内嵌18幅二战真实军事地图与24张战地档案照片，零斜体，适配微信与Safari浏览器。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:title" content="EIDOS 历史战地通讯特刊｜断与连：太平洋棋盘下的 1944 印缅十战与怒江血火纪行" />
+  <meta property="og:description" content="以范长江战地通讯笔法重写的 1944 印缅与滇西战局历史图文电子杂志，内嵌 18 幅二战真实军事地图与 24 张战地档案照片。" />
+  <meta property="og:url" content="https://wileyfan.github.io/eidos-1944-burma-yunnan/" />
+  <meta property="og:image" content="https://wileyfan.github.io/eidos-1944-burma-yunnan/assets/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta itemprop="name" content="EIDOS 历史战地通讯特刊｜断与连：1944 印缅十战与怒江血火纪行" />
+  <meta itemprop="description" content="以范长江战地通讯笔法重写的 1944 印缅与滇西战局历史图文电子杂志（18幅二战真实军事地图 + 24张战地照片）。" />
+  <meta itemprop="image" content="https://wileyfan.github.io/eidos-1944-burma-yunnan/assets/og-cover.jpg" />
+  <style>
+:root {
+  --time-red: #E90606;
+  --time-red-dark: #B50505;
+  --ink: #141414;
+  --ink-soft: #3D3B37;
+  --ink-muted: #6C675E;
+  --paper: #FAF8F4;
+  --paper-warm: #F2EDE2;
+  --desk: #DFD9CD;
+  --rule: #D3CBC0;
+  --dark-bg: #131519;
+  --dark-card: #1C2026;
+  --dark-rule: #2E3440;
+  --dark-ink: #F2EEE6;
+  --dark-muted: #A7A298;
+  --serif: 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Georgia', 'Times New Roman', serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+  --mono: 'SF Mono', 'JetBrains Mono', 'Menlo', 'Consolas', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+a, button, .arch-fig, .gallery-card, .toc-item {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 58px 18px 80px;
+  padding: calc(58px + env(safe-area-inset-top, 0px)) max(18px, env(safe-area-inset-right, 0px)) calc(80px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px));
+  background: var(--desk);
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.85;
+}
+body.modal-open {
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font-family: var(--sans);
+  cursor: pointer;
+}
+
+em, i, cite, dfn, var, address {
+  font-style: normal !important;
+}
+
+/* ---------- TOP CHROME BAR ---------- */
+.topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 900;
+  height: 52px;
+  height: calc(52px + env(safe-area-inset-top, 0px));
+  background: rgba(20, 20, 20, 0.96);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: #FAF8F4;
+  border-bottom: 2px solid var(--time-red);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  padding: env(safe-area-inset-top, 0px) max(20px, env(safe-area-inset-right, 0px)) 0 max(20px, env(safe-area-inset-left, 0px));
+  gap: 12px;
+}
+html.is-wechat #btnPrint {
+  display: none !important;
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-time {
+  background: var(--time-red);
+  color: #FFF;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 2px 9px;
+  line-height: 1.15;
+}
+
+.brand-sub {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: #E7E2D8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-mid {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: #C7C1B6;
+  white-space: nowrap;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-chrome {
+  background: #262930;
+  color: #FAF8F4;
+  border: 1px solid #3C414B;
+  border-radius: 3px;
+  padding: 5px 11px;
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btn-chrome:hover {
+  background: #353942;
+  border-color: #777D8A;
+}
+.btn-chrome.active {
+  background: var(--time-red);
+  border-color: var(--time-red);
+  color: #FFF;
+}
+
+.progress-track {
+  position: fixed;
+  top: 52px;
+  top: calc(52px + env(safe-area-inset-top, 0px));
+  left: 0; right: 0;
+  height: 3px;
+  background: rgba(0, 0, 0, 0.12);
+  z-index: 899;
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--time-red);
+  transition: width 0.12s linear;
+}
+
+/* ---------- CONTENTS DRAWER ---------- */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 12, 16, 0.55);
+  z-index: 950;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.drawer-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.toc-drawer {
+  position: fixed;
+  top: 0; left: 0; bottom: 0;
+  width: min(380px, 90vw);
+  background: #17191E;
+  color: #F3EFE6;
+  z-index: 960;
+  transform: translateX(-100%);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  border-right: 3px solid var(--time-red);
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+}
+.toc-drawer.open { transform: translateX(0); }
+
+.toc-drawer-head {
+  padding: 18px 20px;
+  border-bottom: 1px solid #2C303A;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.toc-drawer-head h3 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  color: #FFF;
+}
+.toc-close {
+  background: transparent;
+  color: #AAA;
+  border: 1px solid #3C414B;
+  border-radius: 3px;
+  padding: 3px 9px;
+  font-size: 12px;
+}
+.toc-list {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding: 12px 0;
+  flex: 1;
+}
+.toc-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 11px 20px;
+  color: #E5E0D5;
+  transition: background 0.15s;
+}
+.toc-item:hover, .toc-item.current {
+  background: rgba(233, 6, 6, 0.14);
+}
+.toc-item .ti-num {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--time-red);
+  font-weight: 700;
+  display: block;
+}
+.toc-item .ti-title {
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ---------- MAGAZINE CONTAINER & SPREADS ---------- */
+.magazine-wrap {
+  max-width: 1120px;
+  margin: 22px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+
+.spread {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.18), 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--rule);
+  position: relative;
+  overflow: hidden;
+  scroll-margin-top: 64px;
+  scroll-margin-top: calc(64px + env(safe-area-inset-top, 0px));
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.spread-inner {
+  padding: 34px 48px 44px;
+}
+
+.spread.dark-spread {
+  background: var(--dark-bg);
+  color: var(--dark-ink);
+  border-color: var(--dark-rule);
+}
+
+/* Flipbook mode */
+body.flip-mode .magazine-wrap {
+  margin-top: 16px;
+}
+body.flip-mode .spread {
+  display: none;
+}
+body.flip-mode .spread.is-active {
+  display: block;
+  animation: fadeSpread 0.22s ease;
+}
+@keyframes fadeSpread {
+  from { opacity: 1; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.flip-nav {
+  display: none;
+  max-width: 1120px;
+  margin: 18px auto 0;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #1B1D22;
+  color: #FAF8F4;
+  border-radius: 4px;
+}
+body.flip-mode .flip-nav {
+  display: flex;
+}
+.flip-nav .btn-flip {
+  background: var(--time-red);
+  color: #FFF;
+  border: none;
+  padding: 7px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 3px;
+}
+.flip-nav .btn-flip:disabled {
+  background: #3F434D;
+  color: #999;
+  cursor: not-allowed;
+}
+
+/* ---------- RUNNING FOLIOS ---------- */
+.folio-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid var(--ink);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+.dark-spread .folio-bar {
+  border-bottom-color: #424957;
+  color: var(--dark-muted);
+}
+.folio-red {
+  color: var(--time-red);
+  font-weight: 800;
+}
+
+.folio-bottom {
+  margin-top: 28px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+.dark-spread .folio-bottom {
+  border-top-color: var(--dark-rule);
+  color: var(--dark-muted);
+}
+
+/* ---------- SPREAD 01: ICONIC TIME COVER ---------- */
+.time-cover-frame {
+  background: var(--time-red);
+  padding: 15px;
+  position: relative;
+}
+.time-cover-inner {
+  background: #0F1013;
+  border: 2px solid #FFFFFF;
+  position: relative;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+.cover-top-strip {
+  background: #FAF8F4;
+  color: var(--ink);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 22px;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--time-red);
+}
+.cover-masthead-row {
+  text-align: center;
+  padding: 14px 20px 6px;
+  background: linear-gradient(180deg, rgba(15,16,19,0.96) 0%, rgba(15,16,19,0.72) 100%);
+  position: relative;
+  z-index: 3;
+}
+.cover-time-word {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: clamp(68px, 11vw, 128px);
+  font-weight: 900;
+  line-height: 0.88;
+  letter-spacing: 0.06em;
+  color: var(--time-red);
+  text-shadow: 0 2px 18px rgba(0,0,0,0.45);
+  user-select: none;
+}
+.cover-sub-masthead {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  letter-spacing: 0.24em;
+  color: #E7E1D4;
+  margin-top: 6px;
+  font-weight: 600;
+}
+.cover-corner-tag {
+  position: absolute;
+  top: 46px;
+  right: 18px;
+  background: var(--time-red);
+  color: #FFF;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  letter-spacing: 0.08em;
+  z-index: 5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.cover-hero {
+  position: relative;
+  min-height: 580px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.cover-hero img.cover-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  filter: contrast(1.08) brightness(0.84) sepia(0.08);
+  cursor: zoom-in;
+}
+.cover-scrim {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(12,13,16,0.02) 0%, rgba(12,13,16,0.68) 38%, rgba(12,13,16,0.96) 100%);
+  padding: 96px 40px 32px;
+}
+.cover-kicker {
+  display: inline-block;
+  background: var(--time-red);
+  color: #FFF;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 3px 10px;
+  margin-bottom: 12px;
+}
+.cover-headline {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: clamp(28px, 3.8vw, 48px);
+  line-height: 1.22;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-shadow: 0 2px 14px rgba(0,0,0,0.75);
+}
+.cover-deck {
+  margin: 0 0 22px;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+  color: #E5DFD3;
+  max-width: 780px;
+}
+.cover-lines {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  border-top: 1px solid rgba(255,255,255,0.28);
+  padding-top: 14px;
+}
+.cover-line-card {
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.45;
+  color: #EAE4D8;
+}
+.cover-line-card strong {
+  display: block;
+  color: #FF6B6B;
+  font-family: var(--mono);
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+/* ---------- EDITORIAL TYPOGRAPHY ---------- */
+.kicker {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--time-red);
+  margin-bottom: 6px;
+}
+.headline-lg {
+  font-family: var(--serif);
+  font-size: clamp(25px, 2.8vw, 36px);
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 10px;
+  letter-spacing: -0.01em;
+}
+.headline-md {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.32;
+  margin: 0 0 8px;
+}
+.deck {
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  margin: 0 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--rule);
+}
+.dark-spread .deck {
+  color: #CFC9BD;
+  border-bottom-color: var(--dark-rule);
+}
+
+.dropcap .dropcap-char {
+  float: left;
+  font-family: var(--serif);
+  font-size: 54px;
+  line-height: 0.9;
+  font-weight: 900;
+  color: var(--time-red);
+  padding: 4px 10px 0 0;
+  margin-top: 2px;
+}
+
+.subhead-ch {
+  -webkit-column-break-after: avoid;
+  break-after: avoid;
+}
+
+figure.arch-fig, .caveat-box, .linkage-note, .battle-card {
+  -webkit-column-break-inside: avoid;
+  break-inside: avoid;
+}
+
+p {
+  margin: 0 0 13px;
+  text-align: justify;
+}
+
+.byline {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  margin-bottom: 16px;
+}
+
+/* ---------- LAYOUT GRIDS ---------- */
+.grid-2col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.grid-8-4 {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 28px;
+  align-items: start;
+}
+.grid-7-5 {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 28px;
+  align-items: start;
+}
+.grid-5-7 {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 28px;
+  align-items: start;
+}
+.grid-3col {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.prose-2col {
+  column-count: 2;
+  column-gap: 30px;
+  column-rule: 1px solid var(--rule);
+}
+.prose-3col {
+  column-count: 3;
+  column-gap: 26px;
+  column-rule: 1px solid var(--rule);
+}
+
+/* ---------- FIGURES, MAPS & CAPTIONS ---------- */
+figure.arch-fig {
+  margin: 0 0 18px;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  padding: 8px;
+  break-inside: avoid;
+}
+.dark-spread figure.arch-fig {
+  background: var(--dark-card);
+  border-color: var(--dark-rule);
+}
+figure.arch-fig img {
+  width: 100%;
+  cursor: zoom-in;
+  transition: opacity 0.15s;
+}
+figure.arch-fig img:hover {
+  opacity: 0.92;
+}
+figcaption {
+  margin-top: 8px;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.dark-spread figcaption {
+  color: #D2CCC0;
+}
+.fig-tag {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--time-red);
+  letter-spacing: 0.04em;
+  margin-right: 6px;
+}
+.fig-credit {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+.dark-spread .fig-credit { color: var(--dark-muted); }
+
+/* ---------- PULL QUOTES, FACT BOXES & CAVEATS ---------- */
+.pull-quote {
+  margin: 18px 0;
+  padding: 12px 18px;
+  border-left: 4px solid var(--time-red);
+  background: var(--paper-warm);
+  font-family: var(--serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--ink);
+  break-inside: avoid;
+}
+.pull-quote cite {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.fact-box {
+  background: var(--paper-warm);
+  border-top: 3px solid var(--time-red);
+  border-bottom: 2px solid var(--ink);
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  line-height: 1.6;
+  break-inside: avoid;
+}
+.fact-box h4 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--time-red);
+  text-transform: uppercase;
+}
+.fact-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.fact-box li {
+  margin-bottom: 7px;
+}
+
+.caveat-box {
+  background: #FFF7EA;
+  border: 1px solid #DFB977;
+  border-left: 4px solid #C27B12;
+  padding: 13px 16px;
+  margin: 16px 0;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.62;
+  color: #3D2B10;
+  break-inside: avoid;
+}
+.caveat-box strong { color: #8A4D00; }
+
+/* ---------- FAN CHANGJIANG WAR CORRESPONDENCE ELEMENTS ---------- */
+.dateline {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 6px 0;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+.dark-spread .dateline {
+  color: #D9D3C7;
+  border-color: var(--dark-rule);
+}
+.dateline-loc {
+  color: var(--time-red);
+  font-weight: 800;
+}
+
+.linkage-note {
+  margin-top: 18px;
+  padding: 15px 20px;
+  background: var(--paper-warm);
+  border-top: 2px solid var(--ink);
+  border-left: 4px solid var(--time-red);
+  break-inside: avoid;
+}
+.dark-spread .linkage-note {
+  background: var(--dark-card);
+  border-top-color: #464E5D;
+}
+.linkage-note .ln-kicker {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: var(--time-red);
+  margin-bottom: 6px;
+}
+.linkage-note p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.78;
+}
+
+.subhead-ch {
+  font-family: var(--serif);
+  font-size: 18.5px;
+  font-weight: 800;
+  color: var(--ink);
+  margin: 20px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--rule);
+  column-span: none;
+}
+.dark-spread .subhead-ch {
+  color: #FFFFFF;
+  border-bottom-color: var(--dark-rule);
+}
+
+/* ---------- BATTLE DISPATCH CARDS (SPREADS 06-08) ---------- */
+.battle-card {
+  border-top: 3px solid var(--ink);
+  padding-top: 14px;
+  margin-bottom: 26px;
+  break-inside: avoid;
+}
+.battle-card.hero-red {
+  border-top-color: var(--time-red);
+}
+.battle-hdr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.battle-code {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--ink);
+  color: #FFF;
+  padding: 2px 8px;
+}
+.battle-card.hero-red .battle-code {
+  background: var(--time-red);
+}
+.battle-date {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  padding: 10px 12px;
+  margin: 10px 0 14px;
+}
+.kpi-cell { min-width: 0; }
+.kpi-cell span {
+  display: block;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+.kpi-cell strong {
+  display: block;
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+/* ---------- COMMANDER VS CARDS & EDITORIAL TABLES ---------- */
+.cmd-card {
+  display: flex;
+  gap: 14px;
+  background: var(--dark-card);
+  border: 1px solid var(--dark-rule);
+  padding: 12px;
+  align-items: center;
+}
+.cmd-card img {
+  width: 96px;
+  height: 112px;
+  object-fit: cover;
+  object-position: top center;
+  flex-shrink: 0;
+  cursor: zoom-in;
+  border: 1px solid #3D4350;
+}
+.cmd-card h4 {
+  margin: 0 0 4px;
+  font-family: var(--sans);
+  font-size: 15px;
+  color: #FFF;
+}
+.cmd-card p {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--dark-muted);
+  text-align: left;
+}
+
+.mag-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 14px 0 18px;
+}
+table.mag-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.52;
+}
+table.mag-table th {
+  background: var(--ink);
+  color: #FAF8F4;
+  text-align: left;
+  padding: 9px 11px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--time-red);
+}
+table.mag-table td {
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+table.mag-table tr:nth-child(even) td {
+  background: rgba(211, 203, 192, 0.22);
+}
+
+/* ---------- TOC LIST IN SPREAD 02 ---------- */
+.toc-spread-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-spread-list li {
+  border-bottom: 1px dashed var(--rule);
+  padding: 8px 0;
+}
+.toc-spread-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 13.5px;
+}
+.toc-spread-list a:hover strong { color: var(--time-red); }
+.toc-spread-list .pno {
+  font-family: var(--mono);
+  font-weight: 700;
+  color: var(--time-red);
+  flex-shrink: 0;
+}
+
+/* ---------- SVG CHART BOXES ---------- */
+.svg-panel {
+  background: #0D0F13;
+  border: 1px solid #2D333E;
+  padding: 14px 16px;
+  margin: 16px 0;
+}
+.svg-panel.light {
+  background: var(--paper-warm);
+  border-color: var(--rule);
+}
+.svg-panel-title {
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.svg-panel svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- SPREAD 12: GALLERY FILTER ---------- */
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.filter-tab {
+  background: var(--dark-card);
+  color: #D9D3C7;
+  border: 1px solid #39404D;
+  padding: 6px 14px;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.filter-tab.active {
+  background: var(--time-red);
+  border-color: var(--time-red);
+  color: #FFF;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.gal-card {
+  background: var(--dark-card);
+  border: 1px solid var(--dark-rule);
+  padding: 7px;
+  cursor: zoom-in;
+  display: flex;
+  flex-direction: column;
+}
+.gal-card.hidden { display: none; }
+.gal-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 7px;
+}
+.gal-card .gc-cap {
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1.4;
+  color: #DFD9CD;
+}
+
+/* ---------- ARCHIVAL LIGHTBOX ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  height: 100dvh;
+  background: rgba(8, 10, 13, 0.94);
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: calc(16px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  overscroll-behavior: contain;
+}
+.lightbox.open { display: flex; }
+.lb-topbar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) 12px max(20px, env(safe-area-inset-left, 0px));
+  color: #EEE;
+  font-family: var(--mono);
+  font-size: 12.5px;
+}
+.lb-btn {
+  background: rgba(255,255,255,0.12);
+  color: #FFF;
+  border: 1px solid rgba(255,255,255,0.22);
+  padding: 5px 12px;
+  border-radius: 3px;
+  font-size: 13px;
+}
+.lb-btn:hover { background: var(--time-red); border-color: var(--time-red); }
+.lb-stage {
+  width: 100%;
+  max-width: 92vw;
+  max-height: 76vh;
+  max-height: 74dvh;
+  display: flex;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.lb-stage img {
+  margin: auto;
+  max-width: 100%;
+  max-height: 74vh;
+  max-height: 72dvh;
+  object-fit: contain;
+  border: 2px solid #2A2E37;
+  transition: width 0.2s;
+}
+.lb-stage img.zoomed {
+  width: 165%;
+  max-width: none;
+  max-height: none;
+  transform: none;
+  cursor: zoom-out;
+}
+.lb-caption {
+  margin-top: 12px;
+  max-width: 820px;
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #EAE4D8;
+}
+
+/* ---------- RESPONSIVE MOBILE (< 768px) ---------- */
+@media (max-width: 768px) {
+  body {
+    padding: calc(54px + env(safe-area-inset-top, 0px)) max(6px, env(safe-area-inset-right, 0px)) calc(64px + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px));
+  }
+  body.flip-mode {
+    padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+  }
+  p { text-align: left; }
+  .brand-sub { display: none; }
+  .topbar {
+    height: calc(52px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) max(10px, env(safe-area-inset-right, 0px)) 0 max(10px, env(safe-area-inset-left, 0px));
+    gap: 6px;
+  }
+  .brand-time { font-size: 14px; padding: 2px 7px; letter-spacing: 1.5px; }
+  .topbar-mid { display: none; }
+  .topbar-actions { gap: 5px; }
+  .btn-chrome { padding: 4px 7px; font-size: 11.5px; white-space: nowrap; }
+  body.flip-mode .flip-nav {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 880;
+    margin: 0;
+    border-radius: 0;
+    border-top: 2px solid var(--time-red);
+    background: rgba(20, 22, 27, 0.96);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px max(12px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+  }
+  .flip-nav .btn-flip {
+    padding: 6px 12px;
+    font-size: 12.5px;
+    flex-shrink: 0;
+  }
+  #flipStatus {
+    font-size: 11.5px;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: center;
+  }
+  .spread-inner { padding: 20px 16px 26px; }
+  .time-cover-frame { padding: 9px; }
+  .cover-hero { min-height: 460px; }
+  .cover-scrim { padding: 52px 18px 22px; }
+  .cover-deck { font-size: 14.5px; line-height: 1.55; margin-bottom: 16px; }
+  .cover-lines { grid-template-columns: repeat(2, 1fr); }
+  .dropcap .dropcap-char { font-size: 46px; padding: 3px 9px 0 0; }
+  .grid-2col, .grid-8-4, .grid-7-5, .grid-5-7, .grid-3col {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .prose-2col, .prose-3col {
+    column-count: 1;
+  }
+  .kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cmd-card { flex-direction: column; align-items: flex-start; }
+  .folio-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin-bottom: 18px;
+  }
+  .folio-bottom {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .lightbox {
+    justify-content: space-between;
+    gap: 10px;
+    padding: calc(10px + env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right, 0px)) calc(14px + env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
+  }
+  .lb-topbar {
+    position: static;
+    width: 100%;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 2px 0;
+    font-size: 11.5px;
+  }
+  .lb-topbar > div {
+    gap: 5px !important;
+    flex-wrap: nowrap;
+  }
+  .lb-btn {
+    padding: 5px 8px;
+    font-size: 11.5px;
+    white-space: nowrap;
+  }
+  .lb-stage {
+    flex: 1;
+    min-height: 0;
+    max-width: 100%;
+    max-height: none;
+  }
+  .lb-stage img {
+    max-height: 100%;
+  }
+  .lb-caption {
+    flex-shrink: 0;
+    margin-top: 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    max-height: 22vh;
+    max-height: 22dvh;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 440px) {
+  .btn-chrome { padding: 4px 6px; font-size: 11px; }
+  .cover-corner-tag { display: none; }
+  .cover-top-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 6px 12px;
+    font-size: 10.5px;
+  }
+  .cover-time-word { font-size: 56px; }
+  .cover-sub-masthead { font-size: 11px; letter-spacing: 0.14em; }
+  .cover-scrim { padding: 40px 14px 18px; }
+  .cover-lines { grid-template-columns: 1fr; gap: 6px; }
+}
+
+/* ---------- PRINT TO PDF (@media print) ---------- */
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body {
+    background: #FFFFFF;
+    padding: 0;
+  }
+  .topbar, .progress-track, .toc-drawer, .drawer-backdrop, .flip-nav, .lightbox {
+    display: none !important;
+  }
+  .magazine-wrap {
+    max-width: 100%;
+    margin: 0;
+    gap: 0;
+  }
+  .spread {
+    display: block !important;
+    box-shadow: none;
+    border: none;
+    break-after: page;
+    page-break-after: always;
+  }
+  .spread:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+}
+</style>
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="topbar-brand">
+      <span class="brand-time">EIDOS</span>
+      <span class="brand-sub">爱道思历史特刊 · 1944 印缅与滇西战地通讯录</span>
+    </div>
+    <div class="topbar-mid" id="pageReadout">P.01 · COVER (1/12)</div>
+    <div class="topbar-actions">
+      <button type="button" class="btn-chrome" id="btnToc">目录 Contents</button>
+      <button type="button" class="btn-chrome" id="btnMode">翻页浏览模式</button>
+      <button type="button" class="btn-chrome" id="btnPrint">打印 / PDF</button>
+    </div>
+  </header>
+  <div class="progress-track"><div class="progress-fill" id="topProgress"></div></div>
+
+  <div class="drawer-backdrop" id="tocBackdrop"></div>
+  <aside class="toc-drawer" id="tocDrawer" aria-label="杂志目录">
+    <div class="toc-drawer-head">
+      <h3>EIDOS 全期十篇通讯目录 (12 SPREADS)</h3>
+      <button type="button" class="toc-close" id="btnTocClose">关闭 ✕</button>
+    </div>
+    <div class="toc-list" id="tocList"></div>
+  </aside>
+
+  <nav class="flip-nav" aria-label="翻页控制">
+    <button type="button" class="btn-flip" id="btnPrev">← 上一跨页 Prev</button>
+    <span id="flipStatus" style="font-family:var(--sans);font-size:13px;"></span>
+    <button type="button" class="btn-flip" id="btnNext">下一跨页 Next →</button>
+  </nav>
+
+  <main class="magazine-wrap">
+    
+<section class="spread" id="spread-01" data-page="P.01 · COVER" data-title="封面：断与连 · 1944 印缅与滇西战地通讯录">
+  <div class="time-cover-frame">
+    <div class="time-cover-inner">
+      <div class="cover-top-strip">
+        <span>EIDOS SPECIAL DOUBLE ISSUE · 爱道思历史战地通讯特刊</span>
+        <span>2026年12月 · 滇西实地考察 × 1944印缅战局全史实录</span>
+      </div>
+      <div class="cover-corner-tag">战地通讯 × 历史地图</div>
+      <div class="cover-masthead-row">
+        <div class="cover-time-word">EIDOS</div>
+        <div class="cover-sub-masthead">WAR CORRESPONDENCE · PACIFIC, INDO-BURMA &amp; SALWEEN THEATERS 1942–1945</div>
+      </div>
+      <div class="cover-hero">
+        <img class="cover-photo" src="assets/ph_salween_bridge.jpg" data-asset="ph_salween_bridge.jpg" data-caption="1944年夏，中国远征军列队通过1942年被炸毁的怒江惠通桥遗址处临时悬索浮桥（NARA SC 193045-S）" alt="1944年夏，中国远征军列队通过1942年被炸毁的怒江惠通桥遗址处临时悬索浮桥（NARA SC 193045-S）"/>
+        <div class="cover-scrim">
+          <span class="cover-kicker">COVER STORY · 太平洋大棋盘与怒江山河</span>
+          <h1 class="cover-headline">断与连：太平洋海权棋盘下的<br>1944 印缅十战与怒江血火纪行</h1>
+          <p class="cover-deck">从马里亚纳的海空跳岛，到若开山谷的后勤堡垒、科希马网球场的白线肉搏，再到怒江滚龙坡上飞扬的关金票与顺濞河畔的残钢——以战地记者的行走之眼，贯通十场决定亚洲近代命运的生死较量。</p>
+          <div class="cover-lines">
+            <div class="cover-line-card"><strong>P.04 · 开篇总论</strong>太平洋总体棋盘：美英海洋跳岛、日军混合困局与中国国门防线</div>
+            <div class="cover-line-card"><strong>P.06 · 印缅六记</strong>后勤堡垒战、白城夜降、提丁申南、桑沙克与科希马网球场</div>
+            <div class="cover-line-card"><strong>P.18 · 怒江冰火</strong>松山无影灯火网，与“二百人两天”对“十七万人九个月”</div>
+            <div class="cover-line-card"><strong>P.20 · 文明切片</strong>鸡血酒、关金票、督战队，及顺濞河老桥与和顺暗房余生</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-02" data-page="P.02–03 · PREFACE &amp; INDEX" data-title="卷首行记、全期十篇通讯目录与滇西考察档案闭环">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">EIDOS</span> · SPECIAL HISTORICAL DISPATCHES</span>
+      <span>P.02 – P.03 · 行记代序与田野档案总览</span>
+    </div>
+    <div class="grid-7-5" style="margin-bottom:24px;">
+      <div>
+        <div class="kicker">CORRESPONDENT'S PREFACE · 行记代序</div>
+        <h2 class="headline-lg">从顺濞河的木板桥，望见太平洋上的万吨巨轮</h2>
+        <div class="dateline">
+          <span class="dateline-loc">【本刊按语 · 写自滇西考察归来】</span>
+          <span>2026年11月17日—27日三段行脚 · 263份田野档案与18幅二战军事原图</span>
+        </div>
+        <p class="dropcap"><span class="dropcap-char">去</span>年深秋，我沿老滇缅公路西行。车轮先从下关翻过漾濞与永平，在顺濞河畔驶过一座至今嘎吱作响的胜备钢架桥，又绕道六十公里去澜沧江边寻访早已被水库淹没的功果桥旧址；随后入保山、上松山、过龙陵、登腾冲国殇墓园，复折往盈江、瑞丽与畹町国门。一路上翻山渡水，耳朵里装满了六十六段口述录音与五十张博物馆旧物，心里却始终悬着一个挥之不去的疑问：同一条六百八十五公里的盘山险道，何以一九四二年五月日军先头二百余尖兵两天便从畹町冲到怒江边，而一九四四年我军十七万大军加上美军空军与重炮，却苦啃了整整九个月？</p>
+        <p>站在怒江东岸，单看眼前山石是找不到答案的。直到把目光越过高黎贡山，再向西翻越两千余米高的钦山与纳加山墙，越过钦敦江、孟加拉湾，一直投向两万里外太平洋上美军正在推进的跳岛舰队，原本割裂在滇西、缅北、若开、英帕尔与河南中原的一张张战报，才像经纬线一样忽然扣合在一起。这本特刊不作枯燥的史料堆砌，而仿效前辈战地记者沿山川河流纪事的旧例，用十篇完整通讯，配以十八幅二战美英军方留存的真实军事地图与二十四帧战地原照，一步步走完一九四四年那场惊心动魄的“断”与“连”。</p>
+      </div>
+      <div>
+        <div class="fact-box" style="margin-bottom:0;">
+          <h4>全期十篇战地通讯目录 · CONTENTS</h4>
+          <ul class="toc-spread-list">
+            <li><a href="#spread-01" data-jump-spread="0"><span><strong>封面 · 惠通桥临时悬索桥上的远征军</strong></span><span class="pno">P.01</span></a></li>
+            <li><a href="#spread-02" data-jump-spread="1"><span><strong>卷首行记与滇西四天学术脑图闭环总表</strong></span><span class="pno">P.02</span></a></li>
+            <li><a href="#spread-03" data-jump-spread="2"><span><strong>一 · 太平洋棋盘上的“断”与“连”：三方思维大碰撞</strong></span><span class="pno">P.04</span></a></li>
+            <li><a href="#spread-04" data-jump-spread="3"><span><strong>二 · 辛泽亚突围记：若开山谷里的后勤堡垒战</strong></span><span class="pno">P.06</span></a></li>
+            <li><a href="#spread-05" data-jump-spread="4"><span><strong>三 · 夜越钦敦江：“星期四行动”与“白城”尖刀</strong></span><span class="pno">P.08</span></a></li>
+            <li><a href="#spread-06" data-jump-spread="5"><span><strong>四 · 钦山血路与申南铁闸：提丁突围与帕勒尔保卫战</strong></span><span class="pno">P.10</span></a></li>
+            <li><a href="#spread-07" data-jump-spread="6"><span><strong>五 · 桑沙克六日与凌空飞渡：整师空运挽救阿萨姆</strong></span><span class="pno">P.12</span></a></li>
+            <li><a href="#spread-08" data-jump-spread="7"><span><strong>六 · 网球场上的十六昼夜：科希马锁死大仓库</strong></span><span class="pno">P.14</span></a></li>
+            <li><a href="#spread-09" data-jump-spread="8"><span><strong>七 · 刀背岭坦克仰攻、耐力大空运与白骨街道</strong></span><span class="pno">P.16</span></a></li>
+            <li><a href="#spread-10" data-jump-spread="9"><span><strong>八 · 怒江两岸的冰火账本：松山火网与九月反攻</strong></span><span class="pno">P.18</span></a></li>
+            <li><a href="#spread-11" data-jump-spread="10"><span><strong>九 · 血酒、钞票与背后枪口：松山半山坡的文明切片</strong></span><span class="pno">P.20</span></a></li>
+            <li><a href="#spread-12" data-jump-spread="11"><span><strong>十 · 顺濞河残钢与和顺暗房 · 42帧历史地图与影集</strong></span><span class="pno">P.22</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="kicker">FIELDWORK LEDGER · 滇西考察四天学术脑图与263份云端档案互证底表</div>
+    <div class="mag-table-wrap">
+      <table class="mag-table">
+        <thead>
+          <tr>
+            <th style="width:14%;">日程与行脚</th>
+            <th style="width:31%;">大观学术团脑图核心脉络（李筠 / 许小亮主理）</th>
+            <th style="width:24%;">现场声像与自驾延伸线对应</th>
+            <th style="width:22%;">核心专著精准互证</th>
+            <th style="width:9%;">档案状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>第一日 (11/20)</strong><br>保山—龙陵：<br>惠通桥 / 松山</td>
+            <td>远征军溃败如滚雪球与反攻如啃骨头的时间密度差；日军止步怒江逻辑；刘家茂毁桥罗生门与龙云、马崇六电报博弈；松山克复后第4天小学复课；引品野实《异国的鬼》。</td>
+            <td>3D路书 <code>P28</code>；凌晨口述 <code>261120_0511–0524</code>（寻访被水库淹没的功果桥、夜访红旗桥）；前序漾濞口述 <code>261117_1708</code> 海空投送反思。</td>
+            <td>《1944：松山战役笔记》引子、第1章、第13章（9月11日镇安小学开学第一课）；《父亲的战场·松山》；《重探抗战史（二）》第5章。</td>
+            <td>文献极备<br>缺当日音像</td>
+          </tr>
+          <tr>
+            <td><strong>第二日 (11/21)</strong><br>龙陵—芒市—腾冲：<br>大金塔 / 史迪威馆</td>
+            <td>中美英同盟博弈与1944.9罗斯福电报摊牌、史迪威撤职；郑洞国“多级三角协调”；汉传地藏本土化 vs 南传巴利语正统转移；德宏弹性治理 vs 强行格式化代价。</td>
+            <td>完整讲座原声 <code>261121_1631</code>（<strong>78分51秒</strong> 1:1 覆盖全脑图）；史迪威公路博物馆 <strong>50张高清藏品照</strong>（含4寸/6寸输油管实物 <code>IMG_3342–3343</code>）。</td>
+            <td>《剑拔弩张的盟友》第2–11章（仰光港、输油管、罗斯福致蒋电报）；《重探抗战史（二）》第5章；《论点史实核查》H1–H12。</td>
+            <td><strong style="color:#0E6B38;">全案闭环</strong></td>
+          </tr>
+          <tr>
+            <td><strong>第三日 (11/22)</strong><br>腾冲：<br>国殇墓园 / 李根源</td>
+            <td>1909云南讲武堂（约1万军官）→唐继尧→龙云→杜聿明昆明兵变；蒋龙“嵌套账本”；《告滇西父老书》面向士绅的中介功能；传统文人“柔日读史，刚日读经”。</td>
+            <td>3D路书 <code>P27</code>（国殇墓园）；个人延伸口述 <code>261124_2033_01</code>（探访李根源出生地故居、经那邦口岸至盈八公路见“马嘉理事件”遗址）。</td>
+            <td>《李根源-告滇西父老书-摘录》（卫立煌评“足当十万大军”）；《剑拔弩张的盟友》第1、4章；《1944：腾冲之围》；《寻找少校梅姆瑞》。</td>
+            <td>文献极备<br>缺当日音像</td>
+          </tr>
+          <tr>
+            <td><strong>第四日 (11/23)</strong><br>腾冲：<br>和顺古镇 / 结营</td>
+            <td>马帮商贸滋养的<strong>缅—印—腾三元国际化内生秩序</strong>；“清明的理智”；以“博弈”统摄惠通桥/松山/国殇墓园/和顺四站；除侵略者外对各方参与者保持历史同情理解。</td>
+            <td>Stage 1 <code>261118_2028</code>（铁丝窝南侨机工无名木牌）与 Stage 3 <code>261127_0801–0809</code>（瑞丽江三道高墙、姐告商铺十去其八、畹町降格）实时对照。</td>
+            <td>《父亲的战场·寻找少校梅姆瑞(1)》（张家药铺暗房92张底片、乡村图书馆藏书2万册）；《杨老五与蔡兰辉(4)》（胡适题匾、土改97%地富）。</td>
+            <td>闭环极佳<br>缺结营音像</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · PREFACE &amp; FIELD INVENTORY</span>
+      <span>P.03</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-03" data-page="P.04–05 · DISPATCH 01" data-title="第一篇：太平洋棋盘上的“断”与“连”——海洋跳岛、混合帝国与国门防线">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 01 · OPENING GRAND STRATEGY</span></span>
+      <span>P.04 – P.05 · 开篇总论：太平洋战争总体棋盘下的三方思维对撞</span>
+    </div>
+    <div class="kicker">FIRST DISPATCH · 从两万里外的海战看懂滇缅战局</div>
+    <h2 class="headline-lg">太平洋棋盘上的“断”与“连”：跳岛海权、混合帝国与国门防线</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【开篇通讯 · 发自太平洋与喜马拉雅之间】</span>
+      <span>1943年底—1944年夏 · 跨战区全局决策推演</span>
+    </div>
+
+    <div class="grid-2col" style="margin-bottom:20px;">
+      <figure class="arch-fig"><img src="assets/map_pacific_1943_44.jpg" width="1200" height="606" decoding="async" data-asset="map_pacific_1943_44.jpg" data-caption="1943–1944年太平洋战区美军双轴跳岛态势原图（SCENE OF BATTLE 1943–1944）：尼米兹沿中太平洋越过吉尔伯特、马绍尔直逼马里亚纳，麦克阿瑟沿新几内亚北岸扑向菲律宾，意图从海上斩断日本本土与东南亚资源圈的航线。（WWII Theater Map / Wikimedia Commons）" alt="1943–1944年太平洋战区美军双轴跳岛态势原图（SCENE OF BATTLE 1943–1944）：尼米兹沿中太平洋越过吉尔伯特、马绍尔直逼马里亚纳，麦克阿瑟沿新几内亚北岸扑向菲律宾，意图从海上斩断日本本土与东南亚资源圈的航线。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 01 · PACIFIC 1943–44</span>1943–1944年太平洋战区美军双轴跳岛态势原图（SCENE OF BATTLE 1943–1944）：尼米兹沿中太平洋越过吉尔伯特、马绍尔直逼马里亚纳，麦克阿瑟沿新几内亚北岸扑向菲律宾，意图从海上斩断日本本土与东南亚资源圈的航线。<span class="fig-credit">ARCHIVE: WWII Theater Map / Wikimedia Commons · 1200×606px</span></figcaption></figure>
+      <figure class="arch-fig"><img src="assets/map_pacific_atlas_1944.jpg" width="1120" height="1086" decoding="async" data-asset="map_pacific_atlas_1944.jpg" data-caption="1944年5月15日二战全亚洲—太平洋战线原图：恰在中国远征军强渡怒江第4日，太平洋海圈收缩、河南中原“一号作战”爆发与印缅英帕尔—科希马激战同处一张世界棋盘。（WWII Battlefront Atlas (May 1944)）" alt="1944年5月15日二战全亚洲—太平洋战线原图：恰在中国远征军强渡怒江第4日，太平洋海圈收缩、河南中原“一号作战”爆发与印缅英帕尔—科希马激战同处一张世界棋盘。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 02 · MAY 15, 1944 ATLAS</span>1944年5月15日二战全亚洲—太平洋战线原图：恰在中国远征军强渡怒江第4日，太平洋海圈收缩、河南中原“一号作战”爆发与印缅英帕尔—科希马激战同处一张世界棋盘。<span class="fig-credit">ARCHIVE: WWII Battlefront Atlas (May 1944) · 1120×1086px</span></figcaption></figure>
+    </div>
+
+    <div class="grid-8-4">
+      <div>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">春</span>风初度一九四四年，若把一幅东亚与太平洋全图摊在案头，世人骤眼看去，会觉得战火碎成了彼此孤立的几块：两万里外的马绍尔群岛与新几内亚海岸炮声隆隆；中原大地与湘桂铁路上日军五十万大军正滚滚南下；印缅边境两千米高的毒瘴丛林里，英印军与日本第十五军缠斗正酣；怒江东岸，十六万中国远征军刚刚架起皮筏与浮桥准备强渡。然而，凡是在前线跑过几年、看过电报与补给单的人都明白，这四处烽火绝非各打各的糊涂仗——牵动它们同一根神经的，乃是全球制海权、制空权与工业运力的冷酷账本。</p>
+
+          <h3 class="subhead-ch">一、美英的现代海洋思维：跳岛绞杀，放弃大陆跳板</h3>
+          <p>站在华盛顿与伦敦的参谋部地图前，美英军政领袖看待世界的方式，是彻头彻尾的<strong>现代海洋网络思维</strong>。工业海权国家从不执着于占领某片荒山野岭的面积，他们盯着的是海港、海峡、航运吨位、前进机场与油料管线。到了一九四三年底与一九四四年春，美国海军上将金与太平洋舰队司令尼米兹已在吉尔伯特、马绍尔群岛实施犀利的<strong>“跳岛作战”</strong>，西南太平洋的麦克阿瑟则沿新几内亚北岸蛙跳逼近菲律宾。美军的算盘极清：绕过日军重兵死守的孤岛据点，只夺取能够修筑重轰炸机跑道与海军锚地的关键节点，再用潜艇与航母特混舰队彻底绞杀日本本土通往荷属东印度油田、马来橡胶与缅甸大米的海上运输线。</p>
+          <p>这一步棋走活，随即引发了整个亚洲战局最深重的一次战略转折。一九四三年底开罗会议与德黑兰会议之后，美英统帅部实际上已经定下决心：<strong>最后击溃日本本土的主攻路线，是从太平洋经马里亚纳群岛、冲绳海空直逼东京，而不再像战初设想的那样，把交通梗塞、补给艰难的中国大陆当作进攻日本本土的主跳板。</strong></p>
+          <p>看清这一条，中美英三方在滇缅战场上一切令人咬牙切齿的摩擦便豁然开朗。早在太平洋战争爆发之初，美军最初属意的赴华主帅庄穆将军（Hugh Drum）本已看透仰光港是中国陆路通道的总开关，据齐锡生《剑拔弩张的盟友》第2章所录，庄穆力主美军必须在加尔各答集结大兵保卫仰光港。可华盛顿在“先欧后亚”与太平洋海空优先的总账下，根本不愿往亚洲大陆投入成建制陆军，遂将认真过头的庄穆束之高阁，改派只索取中国陆军指挥权、却无力调动美军舰队与登陆艇的史迪威来华。英国人更直白：丘吉尔将皇家海军与两栖登陆舰牢牢锁在欧洲诺曼底与地中海，一九四三年八月二十日私下致函参谋长伊斯麦，直斥从仰光两栖登陆反攻缅甸“有害而无益”（《剑拔弩张的盟友》第8章）。在海权霸主的棋盘上，中国战场与中印缅战区的核心价值，被悄悄重新定义为“用最少的欧美兵力拖住百万日本陆军，保住阿萨姆的驼峰机场，不让日军南下印度或回援太平洋”。</p>
+
+          <h3 class="subhead-ch">二、日军的撕裂混合体：精于现代“断网”，死于前现代赌博</h3>
+          <p>再看海峡对面的日本。自明治维新以来，这个岛国既学来了现代海权与总力战的精明算计，骨子里却仍残留着前现代陆军的狂躁与赌性，因而在一九四四年呈现出一种触目惊心的<strong>“现代海洋思维与前现代陆地思维混合”</strong>。</p>
+          <p>说它具有现代网络眼光，毫不为过。一九四二年春，日军进军缅甸并不恋战崇山，三月八日便一刀切下总开关<strong>仰光港</strong>——云南境内二十万民工用双手凿出的滇缅公路一寸未毁，全线外援价值却在出海口被切断的瞬间归零。到了一九四四年春天，眼看美军潜艇与跳岛舰队正把南海航道变成“运输船坟场”，东京大本营一面在四月于中国大陆发动规模空前的<strong>“一号作战”（豫湘桂战役）</strong>，妄图抢通从平汉、粤汉直抵越南的大陆纵贯交通线以替代濒临窒息的海上航线，并端掉美军在华东华南轰炸日本本土的航空基地；一面又在印缅发动指向印度吉大港与阿萨姆驼峰机场的攻势，企图重演一九四二年仰光故事——只要拿下吉大港或摧毁阿萨姆铁路机场群，中美倾力修筑的中印公路与加尔各答—昆明一千七百六十公里输油管（战时输油三百万吨）就会立刻变成一条“前无海港、后无油源”的死路。甚至落到微观的松山山头，日军工兵仍懂得用四十余座子母堡编织不留任何阴影死角的立体交叉火力网。</p>
+          <p>然而，当制海权在太平洋旁落、制空权在缅甸上空尽失之后，日本陆军前现代的一面便彻底压倒了现代理智。牟田口廉也率第十五军八万五千人渡过钦敦江，既无空军掩护，又无汽车补给线，竟幻想让士兵背负两三周口粮、赶着牛羊翻越两千米雨林山墙，去实现“夺粮于敌（丘吉尔给养）”的成吉思汗式奇袭。这哪里还是现代工业战争？分明是丧失海空羽翼后，企图靠徒步穿插与精神狂热去硬撞现代航空物流网的绝命豪赌。</p>
+
+          <h3 class="subhead-ch">三、中国的土地思维与弱国宿命：御敌于国门之外</h3>
+          <p>夹在两大海洋帝国与混合帝国之间的中国，则仍处在深厚而沉重的<strong>前现代土地思维</strong>之中。农耕文明千百年来把国家安全等同于疆域的连续占有——“保家卫国”“驱除鞑虏”“御敌于国门之外”“寸土必争”。敌人跨过畹町、冲到怒江惠通桥，便是山河破碎的切肤剧痛；收复国土，便只能以人海逐山血战、拿性命填平一个个山头。</p>
+          <p>但翻开档案又必须公道地说，中国高层并非对海空权一无所知。据《重探抗战史（二）》第5章（第266页）所录，一九四二年十一月三日蒋介石听取史迪威汇报“安纳吉姆”反攻缅甸方案时，便直指命门：“倘海空实力不充足，中国实不愿派一卒参加此役。反攻开始以前，余必须知英国用于缅甸海空军之实力，方能下令前进。”然而，一个缺乏海军与航空工业的陆权弱国，在海权同盟的全球运力分配桌前手里几乎无牌可打。当罗斯福与丘吉尔把登陆艇全部调往诺曼底与太平洋、又在印帕尔吃紧之际以《中美怒江战役协议书》强力施压重庆渡江时，中国军民只能咽下没有两栖收复仰光的苦果，踩着雨季泥泞，用十七万血肉之躯在怒江峭壁上硬啃世界上最昂贵的陆路战线。</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_loc_1942_43.jpg" width="1080" height="831" decoding="async" data-asset="map_loc_1942_43.jpg" data-caption="1942–1943年东南亚盟军补给线原图（西点军校）：仰光港易手后，加尔各答港、阿萨姆米轨铁路与驼峰机场群成为维系中印缅全线生死的唯一网络总开关。（USMA / Public Domain）" alt="1942–1943年东南亚盟军补给线原图（西点军校）：仰光港易手后，加尔各答港、阿萨姆米轨铁路与驼峰机场群成为维系中印缅全线生死的唯一网络总开关。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 03 · USMA MAP 40</span>1942–1943年东南亚盟军补给线原图（西点军校）：仰光港易手后，加尔各答港、阿萨姆米轨铁路与驼峰机场群成为维系中印缅全线生死的唯一网络总开关。<span class="fig-credit">ARCHIVE: USMA / Public Domain · 1080×831px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/map_ichigo_1944.jpg" width="643" height="739" decoding="async" data-asset="map_ichigo_1944.jpg" data-caption="1944年4月日军“一号作战”（豫湘桂计划）军史原图：当太平洋海运遭美军跳岛与潜艇绞杀，日本陆军被迫在东亚大陆孤注一掷抢通南北陆路走廊。（US Army CMH / Public Domain）" alt="1944年4月日军“一号作战”（豫湘桂计划）军史原图：当太平洋海运遭美军跳岛与潜艇绞杀，日本陆军被迫在东亚大陆孤注一掷抢通南北陆路走廊。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 04 · CMH ICHIGO 1944</span>1944年4月日军“一号作战”（豫湘桂计划）军史原图：当太平洋海运遭美军跳岛与潜艇绞杀，日本陆军被迫在东亚大陆孤注一掷抢通南北陆路走廊。<span class="fig-credit">ARCHIVE: US Army CMH / Public Domain · 643×739px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_pipeline_6in.jpg" width="820" height="643" decoding="async" data-asset="ph_pipeline_6in.jpg" data-caption="1944年加尔各答至昆明6英寸援华输油管跨越缅北河谷悬索架设实景：国内传统“土地叙事”常赞颂手工凿路，却少见这条输油三百万吨的现代工业血管。（NARA US Signal Corps）" alt="1944年加尔各答至昆明6英寸援华输油管跨越缅北河谷悬索架设实景：国内传统“土地叙事”常赞颂手工凿路，却少见这条输油三百万吨的现代工业血管。" loading="lazy"/><figcaption><span class="fig-tag">NARA SC 374713 · PIPELINE</span>1944年加尔各答至昆明6英寸援华输油管跨越缅北河谷悬索架设实景：国内传统“土地叙事”常赞颂手工凿路，却少见这条输油三百万吨的现代工业血管。<span class="fig-credit">ARCHIVE: NARA US Signal Corps · 820×643px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_hump_c46.jpg" width="820" height="651" decoding="async" data-asset="ph_hump_c46.jpg" data-caption="C-46运输机飞越喜马拉雅南麓驼峰航线：它是阿萨姆后勤网向中国抗战腹地输送现代装备的空中桥梁。（USAAF / Air Force History）" alt="C-46运输机飞越喜马拉雅南麓驼峰航线：它是阿萨姆后勤网向中国抗战腹地输送现代装备的空中桥梁。" loading="lazy"/><figcaption><span class="fig-tag">USAAF · THE HUMP</span>C-46运输机飞越喜马拉雅南麓驼峰航线：它是阿萨姆后勤网向中国抗战腹地输送现代装备的空中桥梁。<span class="fig-credit">ARCHIVE: USAAF / Air Force History · 820×651px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_stilwell_sun_map.jpg" width="820" height="808" decoding="async" data-asset="ph_stilwell_sun_map.jpg" data-caption="1944年3月29日缅北前线，史迪威与新38师师长孙立人伏案研读军用地图——此时西边科希马危在旦夕，东边怒江渡江迫在眉睫。（NARA US Signal Corps）" alt="1944年3月29日缅北前线，史迪威与新38师师长孙立人伏案研读军用地图——此时西边科希马危在旦夕，东边怒江渡江迫在眉睫。" loading="lazy"/><figcaption><span class="fig-tag">NARA SC 190517 · 1944.03.29</span>1944年3月29日缅北前线，史迪威与新38师师长孙立人伏案研读军用地图——此时西边科希马危在旦夕，东边怒江渡江迫在眉睫。<span class="fig-credit">ARCHIVE: NARA US Signal Corps · 820×808px</span></figcaption></figure>
+
+        <div class="fact-box">
+          <h4>记者考据注记 · 日军三阶段“断网”代号辨析</h4>
+          <p style="margin-bottom:8px;">民间论述常把日军印缅作战统称为“断作战”，实则按战史档案须严谨区分为三段，但其“掐断交通枢纽”的战略企图一脉相承：</p>
+          <ul>
+            <li><strong>1942.01–05《缅甸攻略作战》</strong>：直取仰光港、克腊戍、逼抵怒江，瞬间瘫痪滇缅公路。</li>
+            <li><strong>1944.02–07《ハ号 / ウ号作战》</strong>：南线若开牵制指向吉大港称“ハ号”（Ha-Go），中路主力渡钦敦江攻英帕尔/科希马威胁阿萨姆称“乌号”（U-Go），七月惨败破产。</li>
+            <li><strong>1944.07–1945.02 狭义《断作战》</strong>：乌号崩溃后，调任滇西第33军高级参谋的辻政信在龙陵—芒市发动反击，方正式定名“断作战”。据《松山战役笔记》第12章引其自陈：一为切断远征军与驻印军会师，二取日本俗语“断然行事，鬼神避之”。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">全盘棋局牵引 · THEATER-WIDE CAUSAL LINK</div>
+      <p>正因为美军决意从太平洋跳岛直捣日本、英军死守欧洲与印度洋、日军在海上濒临窒息时孤注一掷扑向阿萨姆与中原，一九四四年春的每一场印缅山地战都不再只是地方攻防：保住阿萨姆的铁路与机场，就保住了驼峰航线与中印公路的源头；把日本第十五军拖死在英帕尔山坳里，才让五月十一日跨过怒江的中国远征军免遭缅甸方面军倾巢回援。接下来的六篇战地通讯，便是这条因果链上环环相扣的六个火点。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 01: PACIFIC GRAND STRATEGY</span>
+      <span>P.05</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-04" data-page="P.06–07 · DISPATCH 02" data-title="第二篇：辛泽亚突围记——若开山谷里的后勤堡垒战">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 02 · ARAKAN FRONT (OPERATION HA-GO)</span></span>
+      <span>P.06 – P.07 · 第二篇：1944年2月5日—23日 · 辛泽亚后勤堡垒战</span>
+    </div>
+    <div class="kicker">SECOND DISPATCH · 破解日军“断路战法”的第一声惊雷</div>
+    <h2 class="headline-lg">辛泽亚突围记：若开山谷里的后勤堡垒战，如何提前判了“乌号”死刑</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自若开邦马尤山麓】</span>
+      <span>1944年2月5日—2月23日 · 日军第55师团 vs 盟军第15军印第7、5师</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:20px;">
+      <div>
+        <figure class="arch-fig"><img src="assets/map_arakan_usma_1944.jpg" width="590" height="438" decoding="async" data-asset="map_arakan_usma_1944.jpg" data-caption="西点军校战史图集（Map 41 局部详图）：1944年2月4–7日若开“后勤堡垒战”态势图，清晰绘出日军第55师团红色虚线绕过马尤山麓、从陶巴扎南下切断印第7师后路与雅格道克山口的全过程。（USMA West Point Map 41 Inset）" alt="西点军校战史图集（Map 41 局部详图）：1944年2月4–7日若开“后勤堡垒战”态势图，清晰绘出日军第55师团红色虚线绕过马尤山麓、从陶巴扎南下切断印第7师后路与雅格道克山口的全过程。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 05 · USMA ARAKAN 1944</span>西点军校战史图集（Map 41 局部详图）：1944年2月4–7日若开“后勤堡垒战”态势图，清晰绘出日军第55师团红色虚线绕过马尤山麓、从陶巴扎南下切断印第7师后路与雅格道克山口的全过程。<span class="fig-credit">ARCHIVE: USMA West Point Map 41 Inset · 590×438px</span></figcaption></figure>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">孟</span>加拉湾东岸的若开山谷，在一九四四年二月初仍浸在干季清晨冰冷的浓雾里。沿着海岸南北绵延的马尤山脉（Mayu Range）不算太高，山脊四百至六百米，却覆满刀割般的竹林与密藤。山脉东麓有一片狭小的河谷平地，名叫辛泽亚（Sinzweya）；英印第7师把师部的弹药堆、粮秣场、野战医院、工兵连和骡马队全摆在这里，对外唯靠一条狭窄崎岖的雅格道克山口（Ngakyedauk Pass）翻越马尤山脊，通往海滨补给基地。凡熟知丛林兵法的人一眼就能看出，这是个一处被卡便成死地的口袋。</p>
+          <p>日军第55师团樱井支队正是冲着这个死穴来的。二月四日夜起，日军主力悄无声息地摸过英印军战线空隙，如幽灵般绕到印第7师背后的陶巴扎（Taung Bazar），随即掉头向南猛扑。二月六日清晨，大雾未散，刺刀与手榴弹直接撞进了印第7师师部帐篷，师长梅塞维少将连睡衣都没来得及换整齐，便抓起手枪冲出浓雾，退入辛泽亚河谷那片宽不过一千余码的后勤勤务区；紧接着，雅格道克山口被日军重重钉死，公路彻底断绝。按照一九四二年马来亚与缅甸溃败时的旧剧本，英印军只要后路一断，必然丢弃重炮卡车、争相向北溃逃，让日军一路捡现成粮弹顺势直逼印度吉大港。</p>
+          <p>然而，这一次站在后方总揽全局的盟军第十四集团军司令斯利姆中将，早就把剧本撕了。电报发进包围圈，命令干脆得像一块生铁：<strong>“任何部队不许后撤一步，原地结成环形‘后勤堡垒’（英军称 Admin Box）死守，天上会给你们送来一切！”</strong></p>
+          <p>辛泽亚平坝瞬间变成了一座杀气腾腾的铁刺猬。厨师、文书、司机、工兵与野战医院护兵全部抓起恩菲尔德步枪趴上土壕，两支英军坦克中队的 M3 格兰特与李式坦克缩进围栏充当移动碉堡。日军夜夜高呼万岁蜂拥扑来，甚至在二月七日夜惨无人道地血洗了堡垒边缘的野战包扎所，但正面却被坦克七十五毫米霰弹与交叉机枪打得尸积如山。更令围城日军心惊胆战的，是天亮后从吉大港与科米拉方向准时轰鸣而来的天籁——一架架双发 C-47 运输机排成纵队，不顾日军零星高射火力，在马尤山脊上空凌空盘旋，五颜六色的降落伞遮天蔽日地飘进辛泽亚山谷。整整十八天里，盟军起飞七百一十四架次、成功空投六百余次，向这座地面完全孤立的小小堡垒精准扔下一千六百多吨炮弹、口粮、医疗血浆，甚至细到前线官兵急需的眼药水、袜子与牙粉。</p>
+          <p>反观包围圈外的日军第55师团，只靠骡马与单兵背负了一周口粮，本指望三天攻破堡垒吃上“丘吉尔给养”。眼看着堡垒里的英印军越打弹药越足，外围赶来反包围的印第26师与第36师又从北面压了下来，日军从进攻者沦为断粮断弹的瓮中鳖。二月二十四日，饥疲交加的日军被迫分散突围逃亡，全役伤亡逾五千人、阵亡三千一百余人，盟军第十五军伤亡三千五百零六人。历史上第一次，陆军在公路完全断绝的绝境中，单靠天空的翅膀反杀了精锐的日本陆军师团。</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_burma_oct43_may44.jpg" width="1080" height="831" decoding="async" data-asset="map_burma_oct43_may44.jpg" data-caption="西点军校 1943年10月—1944年5月第三次缅甸战役全图：左下角为若开后勤堡垒战，中上部则为紧随其后的英帕尔、科希马与缅北战场。（USMA / Public Domain）" alt="西点军校 1943年10月—1944年5月第三次缅甸战役全图：左下角为若开后勤堡垒战，中上部则为紧随其后的英帕尔、科希马与缅北战场。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 06 · USMA MAP 41</span>西点军校 1943年10月—1944年5月第三次缅甸战役全图：左下角为若开后勤堡垒战，中上部则为紧随其后的英帕尔、科希马与缅北战场。<span class="fig-credit">ARCHIVE: USMA / Public Domain · 1080×831px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/p02_adminbox_drop.jpg" width="780" height="572" decoding="async" data-asset="p02_adminbox_drop.jpg" data-caption="1944年2月，C-47 运输机掠过马尤山脉，向辛泽亚“后勤堡垒”精准空投降落伞补给箱（英国帝国战争博物馆 IWM）。（IWM）" alt="1944年2月，C-47 运输机掠过马尤山脉，向辛泽亚“后勤堡垒”精准空投降落伞补给箱（英国帝国战争博物馆 IWM）。" loading="lazy"/><figcaption><span class="fig-tag">IWM · AIR SUPPLY DROP</span>1944年2月，C-47 运输机掠过马尤山脉，向辛泽亚“后勤堡垒”精准空投降落伞补给箱（英国帝国战争博物馆 IWM）。<span class="fig-credit">ARCHIVE: IWM · 780×572px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_arakan_obs.jpg" width="820" height="593" decoding="async" data-asset="ph_arakan_obs.jpg" data-caption="雅格道克山口前哨，印第7师锡克族官兵隐蔽在热带草丛中监视外围日军动向（IWM）。（Imperial War Museum）" alt="雅格道克山口前哨，印第7师锡克族官兵隐蔽在热带草丛中监视外围日军动向（IWM）。" loading="lazy"/><figcaption><span class="fig-tag">IWM · NGAKYEDAUK PASS</span>雅格道克山口前哨，印第7师锡克族官兵隐蔽在热带草丛中监视外围日军动向（IWM）。<span class="fig-credit">ARCHIVE: Imperial War Museum · 820×593px</span></figcaption></figure>
+
+        <div class="grid-2col" style="gap:10px;margin-top:8px;">
+          <div class="cmd-card" style="background:var(--paper-warm);border-color:var(--rule);flex-direction:column;align-items:flex-start;">
+            <img src="assets/p01_slim.jpg" data-asset="p01_slim.jpg" data-caption="威廉·斯利姆中将（盟军第14集团军司令） · IWM SE3310" alt="William Slim" style="width:100%;height:125px;"/>
+            <div>
+              <h4 style="color:var(--ink);font-size:13.5px;">斯利姆中将（盟军第14集团军）</h4>
+              <p style="color:var(--ink-soft);font-size:12px;">以“后勤堡垒固守 + 立体空投”亲手终结了日军横行东南亚两年的断路包抄神话。</p>
+            </div>
+          </div>
+          <div class="cmd-card" style="background:var(--paper-warm);border-color:var(--rule);flex-direction:column;align-items:flex-start;">
+            <img src="assets/p01_mutaguchi.jpg" data-asset="p01_mutaguchi.jpg" data-caption="牟田口廉也中将（日军第15军司令官） · 档案照片" alt="Mutaguchi Renya" style="width:100%;height:125px;"/>
+            <div>
+              <h4 style="color:var(--ink);font-size:13.5px;">牟田口廉也（日军第15军）</h4>
+              <p style="color:var(--ink-soft);font-size:12px;">无视若开惨败的血淋淋预警，三周后仍驱赶八万五千人渡江重演“夺粮于敌”赌局。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与印缅、滇西战局的互动关系 · THEATER INTERACTION</div>
+      <p>若开“ハ号作战”本是日军为掩护三月中路“乌号作战”而打出的诱饵，意在把盟军预备队全部死锁在孟加拉湾海滨、甚至顺势直取吉大港。但辛泽亚后勤堡垒战的大胜把这步棋彻底翻转过来：不仅吉大港转危为安，更重要的是，<strong>若开战局在二月底提前平定，使斯利姆与蒙巴顿得以在三月中旬放心将百战精锐的印第5师整体抽出，直接装进飞机空运北上救援英帕尔与科希马</strong>。而日军统帅部既未从中吸取“断路已无法困死盟军”的教训，反让第15军带着相同的后勤幻觉一头撞进钦山泥潭，间接导致五月中旬中国远征军强渡怒江时，日军在全缅再无完整机动兵团可东调救火。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 02: BATTLE OF THE LOGISTICS FORTRESS</span>
+      <span>P.07</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread dark-spread" id="spread-05" data-page="P.08–09 · DISPATCH 03" data-title="第三篇：夜越钦敦江——“星期四行动”与插向缅北铁路的“白城”尖刀">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 03 · OPERATION THURSDAY (DEEP AIR INSERTION)</span></span>
+      <span>P.08 – P.09 · 第三篇：1944年3月5日—24日 · 星期四行动</span>
+    </div>
+    <div class="kicker">THIRD DISPATCH · 当日军还在徒步渡江，盟军已从云端砸进敌后三百五十公里</div>
+    <h2 class="headline-lg" style="color:#FFFFFF;">夜越钦敦江：“星期四行动”与插向缅北铁路动脉的“白城”尖刀</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自阿萨姆拉拉加特机场与伊洛瓦底江谷地】</span>
+      <span>1944年3月5日夜—3月24日 · 第3印步师（钦迪特）× 美军第1空中突击群</span>
+    </div>
+
+    <div class="grid-5-7">
+      <div>
+        <figure class="arch-fig"><img src="assets/map_op_thursday.jpg" width="1040" height="1705" decoding="async" data-asset="map_op_thursday.jpg" data-caption="英国官方战史原图《1943年12月—1944年8月第二次钦迪特远征与缅北战线》：图上双机航线箭簇自阿萨姆拉拉加特与海拉坎迪直越钦山、钦敦江，飞插曼德勒—密支那铁路旁的“百老汇”与“白城（毛卢）”。（RAF / Official History Archive）" alt="英国官方战史原图《1943年12月—1944年8月第二次钦迪特远征与缅北战线》：图上双机航线箭簇自阿萨姆拉拉加特与海拉坎迪直越钦山、钦敦江，飞插曼德勒—密支那铁路旁的“百老汇”与“白城（毛卢）”。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 07 · OFFICIAL OP THURSDAY MAP</span>英国官方战史原图《1943年12月—1944年8月第二次钦迪特远征与缅北战线》：图上双机航线箭簇自阿萨姆拉拉加特与海拉坎迪直越钦山、钦敦江，飞插曼德勒—密支那铁路旁的“百老汇”与“白城（毛卢）”。<span class="fig-credit">ARCHIVE: RAF / Official History Archive · 1040×1705px</span></figcaption></figure>
+      </div>
+      <div>
+        <div class="prose-2col" style="column-rule-color:var(--dark-rule);">
+          <p class="dropcap"><span class="dropcap-char">暮</span>色沉落在一九四四年三月五日的阿萨姆南部，拉拉加特（Lalaghat）简陋的泥土跑道上，马达轰鸣声几乎撕裂晚霞。停机坪上一字排开几十架美军双发 C-47 运输机，机尾用粗尼龙绳各自拖着两架帆布木骨的 CG-4A 滑翔机，机舱里挤满英军、廓尔喀与西非步兵，甚至塞进了蒙着眼罩的骡马和拆解开来的微型推土机。就在日军第15军三个师团正于钦敦江东岸集结木筏、准备三天后强渡大江扑向英帕尔的前夜，性情孤傲的奥德·温盖特准将与美军第1空中突击群司令菲利普·科克伦上校，决定率先朝敌人毫无防备的后背捅出一刀。</p>
+          <p>然而起飞前不足两小时，一架美军侦察机拍回来的湿漉漉航拍照片，却让指挥帐篷瞬间陷入死寂：原定降落点“皮卡迪利（Piccadilly）”的丛林空地上，竟横七竖八铺满了缅甸伐木工留下的巨大柚木原木！如果滑翔机摸黑冲下去，只怕顷刻间机毁人亡。是日军识破了机密，还是纯属伐木巧合？帐篷里无人敢替数百条人命拍板。斯利姆中将冷静审视照片，判断周边并无高射炮坑与工事痕迹，遂同温盖特当机立断：取消“皮卡迪利”，把当夜全部五十四架次滑翔机一股脑改投向三百五十公里外另一片丛林林间空地——代号<strong>“百老汇（Broadway）”</strong>。</p>
+          <p>午夜时分，满载官兵与装备的滑翔机群在月光下爬升至四千米高空，悄然越过海拔一千八百米的钦山山墙与宽阔的钦敦江深谷。降落依然惨烈——草丛中暗藏沟壑与树桩，多架滑翔机冲出林缘撞断机翼，三十余名官兵在黑暗中当场殉职。但幸存的工兵立刻发动随行微型推土机，踩着血迹连夜铲平土丘、填埋弹坑。令人惊叹的现代工程效率在第二天黄昏上演：<strong>仅仅二十四小时后，“百老汇”荒野中竟奇迹般铺出一条可供重型 C-47 运输机起降的野战跑道！</strong>接下来数个黑夜，数百架次运输机穿梭如织，硬是将第3印步师九千余名官兵、一千一百多匹骡马与轻重火炮全数垂直投进了日军腹地。</p>
+          <p>三月十六日，从“百老汇”杀出的英国第77旅（卡尔弗特准将）快步西进，一举横跨曼德勒通往密支那的北缅铁路干线，在毛卢（Mawlu）构筑起一座遍布白色降落伞布的坚固环防堡垒——<strong>“白城（White City）”</strong>。列车戛然而止，铁轨炸成麻花，缅甸南北大动脉在敌人心窝里被活生生掐断。</p>
+        </div>
+
+        <div class="grid-2col" style="margin-top:16px;gap:16px;">
+          <figure class="arch-fig"><img src="assets/p03_gliders.jpg" width="780" height="633" decoding="async" data-asset="p03_gliders.jpg" data-caption="1944年3月，美军第1空中突击群 C-47 运输机拖曳 CG-4A 滑翔机飞越印缅群山（USAAF 档案照）。（USAAF）" alt="1944年3月，美军第1空中突击群 C-47 运输机拖曳 CG-4A 滑翔机飞越印缅群山（USAAF 档案照）。" loading="lazy"/><figcaption><span class="fig-tag">USAAF · NIGHT GLIDER TOW</span>1944年3月，美军第1空中突击群 C-47 运输机拖曳 CG-4A 滑翔机飞越印缅群山（USAAF 档案照）。<span class="fig-credit">ARCHIVE: USAAF · 780×633px</span></figcaption></figure>
+          <figure class="arch-fig"><img src="assets/p03_broadway.jpg" width="780" height="824" decoding="async" data-asset="p03_broadway.jpg" data-caption="敌后“百老汇”野战空降场实拍：美军飞行员与英军钦迪特官兵在350公里外的丛林机场内协同调度。（Chindit &amp; USAAF）" alt="敌后“百老汇”野战空降场实拍：美军飞行员与英军钦迪特官兵在350公里外的丛林机场内协同调度。" loading="lazy"/><figcaption><span class="fig-tag">CHINDIT &amp;amp; USAAF · BROADWAY</span>敌后“百老汇”野战空降场实拍：美军飞行员与英军钦迪特官兵在350公里外的丛林机场内协同调度。<span class="fig-credit">ARCHIVE: Chindit &amp; USAAF · 780×824px</span></figcaption></figure>
+        </div>
+
+        <div class="linkage-note">
+          <div class="ln-kicker">与印缅、滇西战局的互动关系 · THEATER INTERACTION</div>
+          <p>虽然温盖特本人不幸于三月二十四日视察途中坠机殉职，但“星期四行动”打出了全战区罕见的“一石三鸟”联动效应：其一，<strong>“白城”截断缅北铁路，直接卡住了给日军第18师团输送弹药粮食的动脉</strong>，极大减轻了正沿胡康—孟拱河谷南攻密支那的中国驻印军（新38师、新22师）与麦瑞尔突击队的正面阻力；其二，缅甸方面军惊见腹地冒出一支近万人的空降大军，不得不慌忙抽调原定增援英帕尔前线的预备部队与第53师团一部回师围剿“白城”；其三，这批战略预备队被死死牵制在伊洛瓦底江谷地，亦使东线怒江上的日军第56师团在五月远征军大反攻爆发时陷入孤立无援之境。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 03: OPERATION THURSDAY</span>
+      <span>P.09</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-06" data-page="P.10–11 · DISPATCH 04" data-title="第四篇：钦山血路与申南铁闸——提丁突围与帕勒尔机场保卫战">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 04 · SOUTHERN IMPHAL AXES (TIDDIM &amp; SHENAM)</span></span>
+      <span>P.10 – P.11 · 第四篇：1944年3月8日—6月20日 · 提丁公路与申南鞍部</span>
+    </div>
+    <div class="kicker">FOURTH DISPATCH · 乌号南翼两把重锤撞上悬崖与山脊</div>
+    <h2 class="headline-lg">钦山血路与申南铁闸：二百四十公里悬崖突围与帕勒尔机场保卫战</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自钦山提丁公路与曼尼普尔申南鞍部】</span>
+      <span>1944年3月8日—6月20日 · 日军第33师团、山本支队 vs 印第17、20、23师</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:18px;">
+      <div>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">钦</span>敦江下游卡莱瓦（Kalewa）江面上，一九四四年三月八日夜木船齐发，牟田口廉也蓄谋已久的“乌号作战”正式拉响第一枪。南路先锋是号称日军丛林精锐的第33师团（柳田元三中将）。在牟田口的算盘里，部署在两百四十余公里之外钦山深处提丁镇（海拔一千七百二十米）的英印第17师孤悬于单线悬崖公路尽头，只要第33师团大步抄后切断退路，不出十日便能像掐死一只口袋里的鸡一样将其全歼，顺带把英帕尔的南大门一脚踹开。</p>
+
+          <h3 class="subhead-ch">一、提丁公路上的贪食与突围</h3>
+          <p>翻看一九四四年联军实测的八十三号英帕尔幅军用地形图，方知提丁公路何其险峻：全长二百四十三公里的单车道土石山路，先在海拔一千七百余米的钦山分水岭刀背上蜿蜒，中段突然急坠一千多米直落滚滚奔流的曼尼普尔河谷吊桥，过桥后再盘旋爬回七百八十六米的英帕尔盆地。由于盟军第4军军长斯库恩斯最初迟疑数日，直到三月十三日方下令印第17师撤退，日军果真抢先一步——三月十八日，日军第215联队绕山插到通藏（Tonzang）附近第一百零九英里碑，一举占领了路卡和英印军囤积的大片军需仓库，把印第17师与大后方一刀两断。</p>
+          <p>生死悬于一线之际，战场上演了一幕极富讽刺的细节：早已啃了十天干粮的日军穿插部队一见满仓牛肉罐头、威士忌与饼干，竟一时纪律松懈、停步大嚼，延误了关键的追击半日。印第17师师长考恩少将趁机咬牙组织部队炸毁曼尼普尔河吊桥，同时英帕尔城内紧急派出的印第23师（第37、49旅）配属坦克由北向南强力接应。此后半个月里，在这条一面绝壁、一面万丈深渊的单线公路上，每逢日军用大树和机枪筑起一道卡点，天上便俯冲下飓风式战机投弹扫射，地上便由坦克开道、廓尔喀步兵端着弯刀沿着山腰包抄。四月四日，印第17师虽付出约一千七百人伤亡，却带着全部重炮、两千辆卡车和伤员完完整整杀回英帕尔！</p>
+          <p>目睹对手在空中补给与装甲掩护下竟把重炮全部带走，第33师团长柳田元三脊背发凉。他敏锐看穿“没有补给线、没吃掉印17师，乌号必败”，遂发电报向牟田口建议中止攻势——结果立刻被暴怒的牟田口革职撤换。</p>
+
+          <h3 class="subhead-ch">二、申南鞍部：九十五昼夜的机场铁闸</h3>
+          <p>就在提丁血路激战的同时，东南轴线上的较量更为沉重。沿着卡巴河谷塔穆（海拔一百九十五米）向西北进军英帕尔，有一条宽阔的柏油公路——这是全战区日军唯一能把卡车、重炮与全军仅有的战车第14联队开上高原的硬路面。然而公路在莫雷边关之后仅仅三十五公里内，便惊人地拔高一千三百二十五米，直冲海拔一千五百二十米的<strong>申南鞍部（Shenam Saddle / 滕诺帕尔）</strong>；翻过这座山鞍，脚下七百多米处便是一马平川的<strong>帕勒尔全天候机场（海拔七百九十五米）</strong>。</p>
+          <p>日军山本支队（配属15厘米重榴弹炮与战车联队）深知，只要把一门重炮架上申南鞍部，就能眼睁睁把帕勒尔跑道炸成废墟。三月中旬起，日军向鞍部周边“克里特”“直布罗陀”“尼珀尔”等几座草木炸光、满是弹坑的焦土山头发起潮水般的昼夜强攻。先是印第20师、继而是轮换上阵的印第23师，在齐腰深的泥浆战壕里与日军拉锯整整九十五天。山头几度易手，双方白刃相见，日军重坦克却始终被窄峭弯道与反坦克炮死死卡在鞍部以东。直至六月二十日雨季倾盆、山本支队油尽弹绝，帕勒尔机场跑道上的 C-47 依然每小时平稳起降。</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_imphal_topo_1944.jpg" width="920" height="1254" decoding="async" data-asset="map_imphal_topo_1944.jpg" data-caption="1944年美英联军 1:253,440 军用地形图（83-H 英帕尔幅原图）：密密麻麻的褐色等高线直观呈现出钦山提丁公路、比申普尔、塔穆—申南陡坡与帕勒尔平坝的惊人高差。（US Army Map Service / Survey of India 1944）" alt="1944年美英联军 1:253,440 军用地形图（83-H 英帕尔幅原图）：密密麻麻的褐色等高线直观呈现出钦山提丁公路、比申普尔、塔穆—申南陡坡与帕勒尔平坝的惊人高差。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 08 · 1944 TOPO SHEET 83-H</span>1944年美英联军 1:253,440 军用地形图（83-H 英帕尔幅原图）：密密麻麻的褐色等高线直观呈现出钦山提丁公路、比申普尔、塔穆—申南陡坡与帕勒尔平坝的惊人高差。<span class="fig-credit">ARCHIVE: US Army Map Service / Survey of India 1944 · 920×1254px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/map_imphal_usma_1944.jpg" width="600" height="660" decoding="async" data-asset="map_imphal_usma_1944.jpg" data-caption="西点军校（Map 41 局部详图）1944年3–4月英帕尔战区攻防详图：红色粗箭标明南路第33师团与东南路山本支队合钳英帕尔之势。（USMA West Point Map 41 Inset）" alt="西点军校（Map 41 局部详图）1944年3–4月英帕尔战区攻防详图：红色粗箭标明南路第33师团与东南路山本支队合钳英帕尔之势。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 09 · USMA IMPHAL INSET</span>西点军校（Map 41 局部详图）1944年3–4月英帕尔战区攻防详图：红色粗箭标明南路第33师团与东南路山本支队合钳英帕尔之势。<span class="fig-credit">ARCHIVE: USMA West Point Map 41 Inset · 600×660px</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="grid-2col" style="margin-bottom:14px;">
+      <figure class="arch-fig"><img src="assets/p04_tiddim.jpg" width="780" height="764" decoding="async" data-asset="p04_tiddim.jpg" data-caption="1944年3月提丁公路悬崖单行道实拍：印第17师正是在如此险窄的钦山山道上携重炮杀出重围（IWM）。（IWM）" alt="1944年3月提丁公路悬崖单行道实拍：印第17师正是在如此险窄的钦山山道上携重炮杀出重围（IWM）。" loading="lazy"/><figcaption><span class="fig-tag">IWM · TIDDIM ROAD CLIFFS</span>1944年3月提丁公路悬崖单行道实拍：印第17师正是在如此险窄的钦山山道上携重炮杀出重围（IWM）。<span class="fig-credit">ARCHIVE: IWM · 780×764px</span></figcaption></figure>
+      <figure class="arch-fig"><img src="assets/p04_shenam.jpg" width="780" height="595" decoding="async" data-asset="p04_shenam.jpg" data-caption="1944年春，海拔1,520米申南鞍部“克里特/乱石山”焦土战壕——守住这道山梁，即守住脚下帕勒尔全天候机场（IWM IND3714）。（IWM IND3714）" alt="1944年春，海拔1,520米申南鞍部“克里特/乱石山”焦土战壕——守住这道山梁，即守住脚下帕勒尔全天候机场（IWM IND3714）。" loading="lazy"/><figcaption><span class="fig-tag">IWM IND3714 · SHENAM SADDLE</span>1944年春，海拔1,520米申南鞍部“克里特/乱石山”焦土战壕——守住这道山梁，即守住脚下帕勒尔全天候机场（IWM IND3714）。<span class="fig-credit">ARCHIVE: IWM IND3714 · 780×595px</span></figcaption></figure>
+    </div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与印缅、滇西战局的互动关系 · THEATER INTERACTION</div>
+      <p>提丁突围与申南铁闸一退一守，直接改写了整个雨季前的兵力天平。印第17师未遭全歼，反而完整保留重炮退回英帕尔充当内线机动拳头，后来正是靠这支精锐在比申普尔与红山彻底砸碎了日军第33师团的最后冲锋；而申南鞍部保住帕勒尔机场，使英帕尔东南门户的大空运始终未停。牟田口原定“四月十日前攻占英帕尔、赶在季风前腾出兵力”的如意算盘就此落空——当五月十一日中国远征军打响怒江渡江第一炮时，日军在南路与东南路仍被死死吸在英帕尔山麓，寸步难抽。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 04: TIDDIM ROAD &amp; SHENAM SADDLE</span>
+      <span>P.11</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-07" data-page="P.12–13 · DISPATCH 05" data-title="第五篇：桑沙克六日与凌空飞渡——海拔千八岩丘如何托起战史首次整师空运">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 05 · SANGSHAK &amp; 5TH INDIAN DIV STRATEGIC AIRLIFT</span></span>
+      <span>P.12 – P.13 · 第五篇：1944年3月19日—29日 · 桑沙克狙击战与整师空运</span>
+    </div>
+    <div class="kicker">FIFTH DISPATCH · 六天卡住时间轴，十一天飞越两千米山墙</div>
+    <h2 class="headline-lg">桑沙克六日与凌空飞渡：海拔千八岩丘如何托起战史首次整师空运</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自乌克鲁尔南麓与多哈扎里军用机场】</span>
+      <span>1944年3月19日—3月29日 · 印第50伞兵旅、印第5师 vs 日军第31师团宫崎支队</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:18px;">
+      <div>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">霍</span>马林渡口的夜水在一九四四年三月十五日寒凉刺骨，日本第31师团（佐藤幸德中将）与第15师团涉水西进，一头扎进绵延数百公里的纳加丘陵。这片人迹罕至的高山雨林海拔动辄两千米，连骡马都只能踩着泥泞山径鱼贯而行。在斯利姆最初的盘算里，如此险绝荒山至多容纳敌人一个联队奇袭，绝无可能钻出一个整编师团；因此，通往印度阿萨姆大后方枢纽迪马普尔的咽喉重镇科希马，此时几乎城门洞开，只驻守着零星伤愈归队与后勤官兵。</p>
+          <p>倘若佐藤幸德畅行无阻，三月二十六日前便能直扑迪马普尔。挡在这支凶猛北路军咽喉上的，恰巧是一座名不见经传的高原荒村——<strong>桑沙克（Sangshak）</strong>。它坐落在乌克鲁尔以南八英里、海拔一千八百二十米的干涸岩石脊上，山顶面积不过七百三十米长、三百七十米宽，铁锹铲下三尺便是坚硬基岩，既挖不出深掩体，山顶更无半滴泉水。三月十九日，仓促奉命进驻高地的印第50伞兵旅（霍普·汤姆森准将，辖第152、153廓尔喀伞兵营及英印炮兵医疗零散部队约一千五百余人），甚至来不及拉起铁丝网，便与扑面而来的日军第31师团左翼宫崎支队正面相撞。</p>
+          <p>接下来六天六夜，这座岩石山头化作人间炼狱。没有淡水，伤员的呻吟响彻浅壕；天上的运输机冒着低云投下帆布水袋与弹药箱，不少摔裂在铁丝网外的岩坡上，伞兵夜间爬出去拾取，甚至只能吮吸混着血污与泥土的湿布润喉。面对拥有山炮与数倍兵力的宫崎支队轮番强攻，伞兵旅硬生生打退日军十八次集团冲锋，自身伤亡约九百人，也将日军死伤拉至六百至一千余人。直到三月二十六日夜奉命化整为零向英帕尔突围前夕，廓尔喀士兵竟在阵前击毙的一名日军少佐遗体公文包里，意外搜出了整份<strong>日军第31师团扑向科希马并直指迪马普尔铁路总仓的全盘作战命令书</strong>！</p>
+          <p>这份沾满血迹的命令书传回盟军司令部，斯利姆与东南亚盟军总司令蒙巴顿勋爵霎时冷汗涔涔——敌人不是一个联队，而是一个满编师团直奔整个阿萨姆的心脏而去！若靠铁路、恒河渡轮再换山路从孟加拉调兵救援，至少耗时三周，届时科希马与英帕尔早已灰飞烟灭。生死关头，蒙巴顿展现了现代海空统帅的惊人魄力：他等不及华盛顿参谋长联席会议的层层公文批复，直接下令<strong>从飞越中国昆明的驼峰航线紧急暂借二十五至三十架美军 C-46 与 C-47 重型运输机</strong>，启动人类战争史上前所未有的壮举——<strong>全建制步兵师跨战区战略空运</strong>。</p>
+          <p>三月十九日至二十九日短短十一天里，刚在若开打完后勤堡垒战大胜的精锐印第5师，在孟加拉海滨的多哈扎里机场拆卸火炮轮轴、蒙住战马双眼，把全师官兵、野战炮、吉普车连同骡马统统装进机舱。七百五十八架次运力凌空拔起，在四千二百米云海之上仅用两小时便跨越日军步行三周方能翻过的两千米山墙：第9旅与第123旅直接降落英帕尔科伦盖伊跑道，第161旅则飞赴阿萨姆上谷地的乔尔哈特机场，下机后乘卡车昼夜疾驰抢在日军前面插向科希马！</p>
+        </div>
+        <figure class="arch-fig"><img src="assets/p05_dakota_imphal.jpg" width="780" height="531" decoding="async" data-asset="p05_dakota_imphal.jpg" data-caption="1944年3月，战史首次全建制步兵师跨战区战略空运实景：刚从若开前线撤下的印第5师官兵携装备登上运输机，两小时飞抵英帕尔与乔尔哈特（IWM CF145）。（IWM CF145）" alt="1944年3月，战史首次全建制步兵师跨战区战略空运实景：刚从若开前线撤下的印第5师官兵携装备登上运输机，两小时飞抵英帕尔与乔尔哈特（IWM CF145）。" loading="lazy"/><figcaption><span class="fig-tag">IWM CF145 · WHOLE-DIVISION AIRLIFT</span>1944年3月，战史首次全建制步兵师跨战区战略空运实景：刚从若开前线撤下的印第5师官兵携装备登上运输机，两小时飞抵英帕尔与乔尔哈特（IWM CF145）。<span class="fig-credit">ARCHIVE: IWM CF145 · 780×531px</span></figcaption></figure>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_raf_imphal_kohima.jpg" width="1080" height="1759" decoding="async" data-asset="map_raf_imphal_kohima.jpg" data-caption="英国皇家空军战史档案原图（RAF-3-15-2）：清晰标出日军第31、15、33师团的黑色虚线进攻箭头，以及左侧极具震撼力的战机图标——盟军空运增援部队从若开海滨直飞英帕尔与迪马普尔的立体航线。（RAF Historical Branch / IWM）" alt="英国皇家空军战史档案原图（RAF-3-15-2）：清晰标出日军第31、15、33师团的黑色虚线进攻箭头，以及左侧极具震撼力的战机图标——盟军空运增援部队从若开海滨直飞英帕尔与迪马普尔的立体航线。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 10 · RAF MARCH–APRIL 1944</span>英国皇家空军战史档案原图（RAF-3-15-2）：清晰标出日军第31、15、33师团的黑色虚线进攻箭头，以及左侧极具震撼力的战机图标——盟军空运增援部队从若开海滨直飞英帕尔与迪马普尔的立体航线。<span class="fig-credit">ARCHIVE: RAF Historical Branch / IWM · 1080×1759px</span></figcaption></figure>
+        <div class="fact-box" style="margin-bottom:0;">
+          <h4>桑沙克—整师空运关键时刻表</h4>
+          <ul>
+            <li><strong>3月19日—26日</strong>：印第50伞兵旅在1,820米无水岩丘钉死宫崎支队6天，并缴获日军第31师团攻占科希马全盘命令。</li>
+            <li><strong>3月19日—29日</strong>：蒙巴顿暂借驼峰重型运输机，11天调拨758架次运力，将印第5师连炮带骡马整体空运至英帕尔与乔尔哈特。</li>
+            <li><strong>时间差逆转</strong>：日军靠双脚翻越纳加山墙耗去三周，盟军两小时航程即把生力军空降在敌人刺刀前面。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="svg-panel">
+  <div class="svg-panel-title" style="color:#FAF8F4;">【EIDOS 军事地理图解】现代海空三维走廊 (~4,300m) vs 线性陆地山墙 (2,250m)</div>
+  <svg viewBox="0 0 960 296" role="img" aria-label="印缅战区东西向海拔与立体空运断面图">
+    <defs>
+      <linearGradient id="mtnFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#B45309" stop-opacity="0.72"/>
+        <stop offset="100%" stop-color="#451A03" stop-opacity="0.25"/>
+      </linearGradient>
+    </defs>
+    <line x1="40" y1="240" x2="925" y2="240" stroke="#475569" stroke-width="1"/>
+    <line x1="40" y1="154" x2="925" y2="154" stroke="#2D333E" stroke-dasharray="4 4"/>
+    <line x1="40" y1="69" x2="925" y2="69" stroke="#2D333E" stroke-dasharray="4 4"/>
+    <text x="8" y="243" fill="#94A3B8" font-size="11.5" font-family="JetBrains Mono, monospace">0m</text>
+    <text x="8" y="157" fill="#94A3B8" font-size="11.5" font-family="JetBrains Mono, monospace">2km</text>
+    <text x="8" y="72" fill="#94A3B8" font-size="11.5" font-family="JetBrains Mono, monospace">4km</text>
+    <polygon points="40,240 70,239.4 195,239.4 335,166.6 485,203.9 625,206.3 775,144.0 895,234.0 925,240" fill="url(#mtnFill)"/>
+    <polyline points="70,239.4 195,239.4 335,166.6 485,203.9 625,206.3 775,144.0 895,234.0" fill="none" stroke="#F59E0B" stroke-width="3"/>
+    <path d="M 195,239 Q 410,12 625,206" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-dasharray="9 6"/>
+    <text x="410" y="34" fill="#7DD3FC" font-size="13" font-weight="700" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">盟军 C-47 / 滑翔机三维空运走廊 (~4,300m · 耐力行动 86 天空运 19,000 吨)</text>
+    <text x="775" y="128" fill="#FDA4AF" font-size="12.5" font-weight="700" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">日军骡马被困泥泞高山断粮</text>
+    <circle cx="70" cy="239.4" r="5.5" fill="#38BDF8" stroke="#131519" stroke-width="2"/><text x="70" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">吉大港港口</text><text x="70" y="281" fill="#38BDF8" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">15m</text><circle cx="195" cy="239.4" r="5.5" fill="#38BDF8" stroke="#131519" stroke-width="2"/><text x="195" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">阿加尔塔拉</text><text x="195" y="281" fill="#38BDF8" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">14m</text><circle cx="335" cy="166.6" r="5.5" fill="#F59E0B" stroke="#131519" stroke-width="2"/><text x="335" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">卢赛/钦山脊</text><text x="335" y="281" fill="#F59E0B" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">1720m</text><circle cx="485" cy="203.9" r="5.5" fill="#4ADE80" stroke="#131519" stroke-width="2"/><text x="485" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">比申普尔/红山</text><text x="485" y="281" fill="#4ADE80" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">845m</text><circle cx="625" cy="206.3" r="5.5" fill="#38BDF8" stroke="#131519" stroke-width="2"/><text x="625" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">英帕尔三机场</text><text x="625" y="281" fill="#38BDF8" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">790m</text><circle cx="775" cy="144.0" r="5.5" fill="#F87171" stroke="#131519" stroke-width="2"/><text x="775" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">桑沙克/纳加脊</text><text x="775" y="281" fill="#F87171" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">2250m</text><circle cx="895" cy="234.0" r="5.5" fill="#F87171" stroke="#131519" stroke-width="2"/><text x="895" y="264" fill="#E5E0D5" font-size="12" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif">钦敦江渡口</text><text x="895" y="281" fill="#F87171" font-size="11.5" font-weight="700" text-anchor="middle" font-family="JetBrains Mono, monospace">140m</text>
+  </svg>
+</div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与印缅、滇西战局的互动关系 · THEATER INTERACTION</div>
+      <p>蒙巴顿从驼峰航线临时抽调二十多架美军运输机，一度引发重庆方面极大忧虑，以为援华物资将被无限削减。然而放眼全局就会看清，这十一天正是挽救中国抗战外援动脉的决定性一刻：<strong>飞向昆明的驼峰机群全部起飞自阿萨姆机场，其航空汽油与备件全靠迪马普尔铁路输送</strong>。桑沙克六天血战换来的情报与空运窗口，把印第5师及时塞进了英帕尔与科希马门缝里，不仅救下了英军第4军，更直接保住了五月中国远征军强渡怒江所仰赖的阿萨姆总油库与美军第14航空队补给源头。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 05: SANGSHAK &amp; 5TH DIV AIRLIFT</span>
+      <span>P.13</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-08" data-page="P.14–15 · DISPATCH 06" data-title="第六篇：网球场上的十六昼夜——科希马山脊怎样锁死阿萨姆铁路大仓库">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 06 · THE SIEGE OF KOHIMA (GARRISON HILL)</span></span>
+      <span>P.14 – P.15 · 第六篇：1944年4月4日—18日 · 科希马围城战</span>
+    </div>
+    <div class="kicker">SIXTH DISPATCH · “东方斯大林格勒”的门闩效应</div>
+    <h2 class="headline-lg">网球场上的十六昼夜：一千五百人怎样在十八码之间锁死阿萨姆总仓库</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自纳加丘陵科希马兵营山】</span>
+      <span>1944年4月4日—4月18日 · 皇家西肯特第4营等约1,500守军 vs 日军第31师团</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:18px;">
+      <div>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">从</span>海拔一百四十五米的阿萨姆平坝火车总站迪马普尔（Dimapur）出发，沿着通往英帕尔的唯一柏油公路向东南盘旋，不过短短四十九公里，路基便骤然爬升一千三百米，跨上一道狭长的马鞍形山脊——这便是后来被战史称为“东方斯大林格勒”的<strong>科希马（Kohima，海拔一千四百四十五米）</strong>。整条兵营山脊长不足一英里、宽仅四百码，却是印度东北大门上唯一的一道铁门闩。山脚下的迪马普尔仓库绵延十一英里，囤积着足以供应全线数十万盟军与中印公路修路部队的炮弹、大米、汽油与医疗物资，此刻却几乎没有重兵守卫。只要佐藤幸德的第31师团越过这道山脊冲下斜坡，整个中印缅战区的后勤底座便会瞬间崩塌。</p>
+          <p>四月四日，摆脱桑沙克纠缠的日军第31师团如黑潮般涌上科希马外围山头。千钧一发之际，刚刚经由乔尔哈特空运赶到的印第161旅，把下属的<strong>英国皇家西肯特团第4营</strong>（拉沃蒂中校）连同随后抢进包围圈的第4/7拉杰普特连，硬生生塞进了科希马山脊。与原先留守的阿萨姆团残部、伤愈兵及尼泊尔民兵合在一处，总指挥理查兹上校手里可供战斗的兵力仅有区区<strong>一千五百人</strong>；而四面八方围攻上来的，是装备迫击炮与山炮的一万二千余名日军主力。</p>
+          <p>从四月五日日军切断通往迪马普尔的公路并夺去高地供水池起，科希马守军被一寸寸压缩到狭小的<strong>兵营山（Garrison Hill）</strong>与紧邻的英国副专员波西官邸平地。那里原本有一片画着洁白石灰线的沥青网球场，如今化作整场第二次世界大战中最狭仄、最惨烈的近战修罗场。日军伏在网球场南端的灌木台阶后，英印守军趴在北端官邸废墟的弹坑里，双方相距仅仅十八米——一块标准网球场的长度！天一黑，手榴弹便像冰雹一样隔着早已打烂的球网来回抛掷，有时甚至刚落进战壕就被对方一把抓起反扔回去；刺刀与工兵铲在焦黑树桩间反复绞杀，炮火把参天古树剥得只剩光秃秃的焦干，满山弥漫着火药与腐尸的恶臭。</p>
+          <p>兵营山里没有水井，守军每天只能靠空投水桶和舔食芭蕉叶露水解渴，野战绷带所里躺满的数百名重伤员毫无掩蔽，不断遭日军迫击炮弹二次击中。然而，这支一千五百人的孤军却死死咬住了山脊核心。更为关键的是，退守西侧两英里外<strong>乔特索马（Jotsoma）</strong>的印第161旅炮兵阵地，在观测员精准指引下昼夜向网球场南缘倾泻猛烈榴弹，打得日军每次集结冲锋都被劈头盖脸砸散；头顶上，乔尔哈特起飞的运输机与俯冲轰炸机冒着峡谷乱流不断向巴掌大的山顶空投弹药。整整十六个暗无天日的昼夜过去，四月十八日清晨，从迪马普尔火速增援南下的英国第2师协同印第161旅终于撞开北侧山路，满脸黑灰、衣衫褴褛的西肯特营幸存者从弹坑里爬出来，向解围战友摇了摇手里滚烫的步枪——山脊还在，迪马普尔完好无损！</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_kohima_ridge.jpg" width="500" height="746" decoding="async" data-asset="map_kohima_ridge.jpg" data-caption="英国官方战史科希马山脊战术地图（Sketch 10）：以精密等高线标示兵营山（GARRISON HILL）、网球场所在的副专员官邸平地（BUNGALOW）、库基哨所、粮库与监狱山（JAIL HILL）及迪马普尔公路咽喉。（Official Kohima Battlefield Map）" alt="英国官方战史科希马山脊战术地图（Sketch 10）：以精密等高线标示兵营山（GARRISON HILL）、网球场所在的副专员官邸平地（BUNGALOW）、库基哨所、粮库与监狱山（JAIL HILL）及迪马普尔公路咽喉。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 11 · SKETCH 10: KOHIMA RIDGE</span>英国官方战史科希马山脊战术地图（Sketch 10）：以精密等高线标示兵营山（GARRISON HILL）、网球场所在的副专员官邸平地（BUNGALOW）、库基哨所、粮库与监狱山（JAIL HILL）及迪马普尔公路咽喉。<span class="fig-credit">ARCHIVE: Official Kohima Battlefield Map · 500×746px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/map_kohima_wire_1944.jpg" width="756" height="735" decoding="async" data-asset="map_kohima_wire_1944.jpg" data-caption="1944年4月9日发自战时美联社的科希马新闻电讯地图：电文直指日军逼近距阿萨姆大动脉铁路仅35英里，清晰呈现当时全球媒体对中印缅交通线断绝的极度焦灼。（1944 Wire Service Archive）" alt="1944年4月9日发自战时美联社的科希马新闻电讯地图：电文直指日军逼近距阿萨姆大动脉铁路仅35英里，清晰呈现当时全球媒体对中印缅交通线断绝的极度焦灼。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 12 · 1944 AP WIRE MAP</span>1944年4月9日发自战时美联社的科希马新闻电讯地图：电文直指日军逼近距阿萨姆大动脉铁路仅35英里，清晰呈现当时全球媒体对中印缅交通线断绝的极度焦灼。<span class="fig-credit">ARCHIVE: 1944 Wire Service Archive · 756×735px</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="grid-2col" style="margin-bottom:14px;">
+      <figure class="arch-fig"><img src="assets/p06_kohima_tennis.jpg" width="780" height="561" decoding="async" data-asset="p06_kohima_tennis.jpg" data-caption="1944年4月科希马副专员官邸网球场战地实拍：昔日绿荫官邸化作一片白骨般的枯木焦土，英日双方就在这片仅隔十余米的球场两端激战十六昼夜（IWM IND3483）。（IWM IND3483）" alt="1944年4月科希马副专员官邸网球场战地实拍：昔日绿荫官邸化作一片白骨般的枯木焦土，英日双方就在这片仅隔十余米的球场两端激战十六昼夜（IWM IND3483）。" loading="lazy"/><figcaption><span class="fig-tag">IWM IND3483 · THE TENNIS COURT</span>1944年4月科希马副专员官邸网球场战地实拍：昔日绿荫官邸化作一片白骨般的枯木焦土，英日双方就在这片仅隔十余米的球场两端激战十六昼夜（IWM IND3483）。<span class="fig-credit">ARCHIVE: IWM IND3483 · 780×561px</span></figcaption></figure>
+      <figure class="arch-fig"><img src="assets/p06_kohima_hill.jpg" width="780" height="522" decoding="async" data-asset="p06_kohima_hill.jpg" data-caption="1944年4–5月科希马兵营山反攻阵地实景：树干被数万发炮弹削成尖刺，英军正借焦土掩体逐壕收复外围高地（IWM IND3698）。（IWM IND3698）" alt="1944年4–5月科希马兵营山反攻阵地实景：树干被数万发炮弹削成尖刺，英军正借焦土掩体逐壕收复外围高地（IWM IND3698）。" loading="lazy"/><figcaption><span class="fig-tag">IWM IND3698 · GARRISON HILL</span>1944年4–5月科希马兵营山反攻阵地实景：树干被数万发炮弹削成尖刺，英军正借焦土掩体逐壕收复外围高地（IWM IND3698）。<span class="fig-credit">ARCHIVE: IWM IND3698 · 780×522px</span></figcaption></figure>
+    </div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与印缅、滇西战局的互动关系 · THEATER INTERACTION</div>
+      <p>科希马之战表面看是一场几百码山坡上的步兵血斗，实则卡住了整个中印缅战区的“大动脉闸门”。四月上旬正是日军第31师团携粮耗尽前的最后黄金窗口——佐藤幸德原计划抢下迪马普尔大仓库，用盟军堆积如山的粮食与卡车就地反哺全军。<strong>因为这一千五百人在网球场上硬扛十六天，日军永远失去了染指阿萨姆铁路网的可能</strong>。铁路未断，源源不断的燃料和炮弹才能继续北运雷多，支撑中国驻印军与麦瑞尔突击队在五月十七日奇袭拿下密支那机场；也正是迪马普尔的后方稳固，使华盛顿得以腾出手来全速保障东岸怒江反攻的空中火力与物资投送。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 06: THE TENNIS COURT AT KOHIMA</span>
+      <span>P.15</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread dark-spread" id="spread-09" data-page="P.16–17 · DISPATCH 07" data-title="第七篇：刀背岭坦克仰攻、八十六天空中桥与钦敦江白骨街道">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 07 · NUNSHIGUM, OPERATION STAMINA &amp; U-GO COLLAPSE</span></span>
+      <span>P.16 – P.17 · 第七篇：1944年4月7日—7月3日 · 保卫跑道、大空运与全面崩盘</span>
+    </div>
+    <div class="kicker">SEVENTH DISPATCH · 包围圈内的十五万大军越打越强，包围圈外的进攻者率先饿垮</div>
+    <h2 class="headline-lg" style="color:#FFFFFF;">刀背岭坦克仰攻、八十六天空中桥与钦敦江上的“白骨街道”</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自英帕尔科伦盖伊跑道与109英里碑】</span>
+      <span>1944年4月7日—7月3日 · 农西古姆争夺战 · 耐力行动 · 佐藤抗命 · 109碑会师</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:18px;">
+      <div>
+        <div class="prose-2col" style="column-rule-color:var(--dark-rule);">
+          <p class="dropcap"><span class="dropcap-char">科</span>希马山脊厮杀正酣的同一周，南面百余公里外的英帕尔盆地同样走到了悬崖边上。四月中旬，西侧通往西尔查尔（Silchar）的最后一座公路悬索桥被日军工兵炸入深谷，英帕尔与外界的地面陆路联系至此百分百归零。四面崇山尽插日军膏药旗，十五万英印守军看似已成瓮中死鳖。唯一能让这支庞大兵团活下去的，只有海拔七百八十六米盆地平坝上的三座全天候硬化跑道——尤其是北侧的<strong>科伦盖伊主机场（Koirengei）</strong>。</p>
+
+          <h3 class="subhead-ch">一、农西古姆：三十吨坦克单车爬上刀背绝壁</h3>
+          <p>就在这时，一只铁拳猛然悬在了主机场头顶。四月七日起，日军第15师团第51联队大部突破英帕尔东北角，一举占领了突兀矗立于平坝之上的<strong>农西古姆高地（Nunshigum Ridge，海拔一千一百六十米）</strong>。这座楔形山脊高出平原整整三百七十米，距科伦盖伊机场跑道直线距离仅有五点五公里——日军只要举起炮兵望远镜，跑道上每一架起降的运输机都清清楚楚，几门山炮与迫击炮便足以让整座机场彻底报废。</p>
+          <p>英印步兵连续仰攻受挫，高地陡坡窄如刀刃、松土滑腻，连日军老兵都断定装甲车绝无可能登顶。四月十三日拂晓，印第5师孤注一掷祭出步坦空立体合成强攻：先是英军飓风与复仇者俯冲轰炸机贴着山脊反复轰炸扫射，紧接着，英国第3龙骑兵团 B 中队的重型 <strong>M3 格兰特坦克</strong>发出一阵震耳欲聋的咆哮，以仅仅容纳一辆车宽的单车纵队，沿着近三十度的泥泞绝壁硬生生往山顶爬去！山脊上日军拼死投掷磁性反坦克雷、以机枪专打掀开炮塔盖指引方向的坦克车长。短短数小时激战里，冲上顶峰的全部带队坦克军官几乎悉数阵亡，副手与车长遗体并肩挤在炮塔里继续探身喊口令，协同紧跟履带的廓尔喀步兵抵近至十五码距离，用七十五毫米主炮平射将日军暗堡逐一轰塌。黄昏时分，农西古姆重归盟军掌握——英帕尔的心脏起搏器保住了！</p>
+
+          <h3 class="subhead-ch">二、“耐力行动”：把包围圈反转为绞肉机</h3>
+          <p>农西古姆枪声刚落，人类战争史上最壮阔的空中后勤机器——<strong>“耐力行动（Operation Stamina）”</strong>全速开动。从四月十八日至六月三十日整整八十六天里，孟加拉平坝上的科米拉、阿加尔塔拉与西尔查尔机场昼夜灯火通明，数百架 C-47 与 C-46 穿越四千五百米高空雷暴云层，在科伦盖伊、图里哈尔与帕勒尔三座跑道上如公共汽车般密集起降。八十六天里，天空不仅向被围盆地灌入<strong>一万九千吨弹药、油料、药品与新鲜口粮</strong>（峰值单日超过五百吨），空运进场<strong>一万二千名生力援军</strong>，更令人拍案叫绝的是，斯利姆利用返程空机舱反向疏散了一万三千名伤病员和四万二千名无需作战的后勤冗员！</p>
+          <p>一出一进之间，战争的力学彻底逆转：被围在盆地里的十五万守军卸下包袱、越打越强；当五月二十日至二十九日日军第33师团与印度国民军冒死突进到距英帕尔中心仅十六公里（十英里）的比申普尔与<strong>红山（Red Hill / 迈巴姆）</strong>发起最后亡命一击时，迎接他们的是弹药无限的英印第17、20师与满油满弹的坦克群，进攻在平原边缘撞得粉碎。</p>
+
+          <h3 class="subhead-ch">三、佐藤抗命、109英里碑会师与白骨溃退</h3>
+          <p>真正被困死、饿垮的，反而是包围圈外的日本第十五军。五月十三日，英军第2师借助李式坦克强攻，终于彻底夺回科希马网球场高地；五月季风大雨倾盆而下，山道化作齐膝烂泥，运粮牛羊成批倒毙。连续二十多天没领到一粒大米、手下官兵只能啃草根抓青蛙充饥的第31师团长佐藤幸德，在五月三十一日做出了日本陆军史上极其罕见的举动——公开违抗牟田口“死守待援”的严令，擅自率领骨瘦如柴的残部向钦敦江方向撤退。</p>
+          <p>六月二十二日，沿印度二号国道南攻的英第2师与北上的印第5师，在海拔一千一百二十米的<strong>第一百零九英里碑</strong>胜利会师，当夜首批满载物资的大卡车开着雪亮车灯直入英帕尔城。七月三日，走投无路的牟田口廉也正式下达“乌号作战中止令”。三个多月前意气风发渡过钦敦江的八万五千名日军，此时伤亡惨重逾<strong>五万三千人</strong>，其中超过三万零五百人并非倒在弹雨下，而是活活死于饥饿、暴雨、疟疾与痢疾。溃退回钦敦江的烂泥山道两旁白骨累累，连日本幸存老兵自己都称之为“白骨街道”。</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_burma_jun44_may45.jpg" width="1080" height="831" decoding="async" data-asset="map_burma_jun44_may45.jpg" data-caption="西点军校战史图集（Map 42）1944年6月—1945年5月盟军第三次缅甸战役反攻全图：清晰标注英第2师与印第5师在109英里碑会师、日军第15军全线溃退钦敦江，以及东翼密支那与怒江滇西大反攻的同步合拢。（USMA / Public Domain）" alt="西点军校战史图集（Map 42）1944年6月—1945年5月盟军第三次缅甸战役反攻全图：清晰标注英第2师与印第5师在109英里碑会师、日军第15军全线溃退钦敦江，以及东翼密支那与怒江滇西大反攻的同步合拢。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 13 · USMA MAP 42</span>西点军校战史图集（Map 42）1944年6月—1945年5月盟军第三次缅甸战役反攻全图：清晰标注英第2师与印第5师在109英里碑会师、日军第15军全线溃退钦敦江，以及东翼密支那与怒江滇西大反攻的同步合拢。<span class="fig-credit">ARCHIVE: USMA / Public Domain · 1080×831px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/p07_lee_tanks.jpg" width="780" height="601" decoding="async" data-asset="p07_lee_tanks.jpg" data-caption="1944年春夏之交，M3 格兰特/李式中型坦克协同廓尔喀步兵在陡峭山脊与公路沿线逐堡清剿日军（IWM）。（IWM）" alt="1944年春夏之交，M3 格兰特/李式中型坦克协同廓尔喀步兵在陡峭山脊与公路沿线逐堡清剿日军（IWM）。" loading="lazy"/><figcaption><span class="fig-tag">IWM · M3 TANKS &amp;amp; GURKHAS</span>1944年春夏之交，M3 格兰特/李式中型坦克协同廓尔喀步兵在陡峭山脊与公路沿线逐堡清剿日军（IWM）。<span class="fig-credit">ARCHIVE: IWM · 780×601px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/p07_supply_drop.jpg" width="780" height="571" decoding="async" data-asset="p07_supply_drop.jpg" data-caption="“耐力行动”86天大空运现场：源源不断的1.9万吨物资通过三座跑道与空投场养活15万被围守军（IWM CI602）。（IWM CI602）" alt="“耐力行动”86天大空运现场：源源不断的1.9万吨物资通过三座跑道与空投场养活15万被围守军（IWM CI602）。" loading="lazy"/><figcaption><span class="fig-tag">IWM CI602 · OPERATION STAMINA</span>“耐力行动”86天大空运现场：源源不断的1.9万吨物资通过三座跑道与空投场养活15万被围守军（IWM CI602）。<span class="fig-credit">ARCHIVE: IWM CI602 · 780×571px</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="grid-2col" style="margin-bottom:14px;">
+      <figure class="arch-fig"><img src="assets/p08_linkup.jpg" width="780" height="539" decoding="async" data-asset="p08_linkup.jpg" data-caption="1944年6月22日历史瞬间：南下的英第2师与北上的印第5师官兵在109英里碑胜利握手，长达三个月的英帕尔之围彻底解除（IWM）。（IWM）" alt="1944年6月22日历史瞬间：南下的英第2师与北上的印第5师官兵在109英里碑胜利握手，长达三个月的英帕尔之围彻底解除（IWM）。" loading="lazy"/><figcaption><span class="fig-tag">IWM · MILESTONE 109 LINK-UP</span>1944年6月22日历史瞬间：南下的英第2师与北上的印第5师官兵在109英里碑胜利握手，长达三个月的英帕尔之围彻底解除（IWM）。<span class="fig-credit">ARCHIVE: IWM · 780×539px</span></figcaption></figure>
+      <figure class="arch-fig"><img src="assets/p08_ordnance.jpg" width="780" height="600" decoding="async" data-asset="p08_ordnance.jpg" data-caption="1944年夏，英印与廓尔喀士兵检视沿溃退山道缴获的大批日军遗弃重炮与弹药（IWM）。（IWM）" alt="1944年夏，英印与廓尔喀士兵检视沿溃退山道缴获的大批日军遗弃重炮与弹药（IWM）。" loading="lazy"/><figcaption><span class="fig-tag">IWM · CAPTURED JAPANESE GUNS</span>1944年夏，英印与廓尔喀士兵检视沿溃退山道缴获的大批日军遗弃重炮与弹药（IWM）。<span class="fig-credit">ARCHIVE: IWM · 780×600px</span></figcaption></figure>
+    </div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与印缅、滇西战局的互动关系 · THEATER INTERACTION</div>
+      <p>七月三日乌号作战的彻底崩盘，立刻像推倒多米诺骨牌一样震动了东边的怒江与缅北战场。日本第15军精锐尽丧，缅甸方面军手里已无半支可调的完整预备师团；八月三日密支那亦在中美驻印军苦战后陷落。为了防止全缅在年底前被中美印三路拦腰斩断，缅甸方面军司令官河边正三只得在七月仓促把素以狠辣著称的高级参谋<strong>辻政信</strong>派往驻守滇西的第33军，拼凑残部在龙陵—芒市一线发动狭义的<strong>“断作战”</strong>，死死拖住中国远征军与驻印军的会师——印缅西线的雪崩，直接把战火的最后一轮死斗推上了怒江西岸。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 07: NUNSHIGUM, STAMINA &amp; COLLAPSE</span>
+      <span>P.17</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-10" data-page="P.18–19 · DISPATCH 08" data-title="第八篇：怒江两岸的冰火账本——松山“无影灯”火网与“二百人两天”对“十七万人九个月”">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 08 · THE SALWEEN FRONT &amp; SONGSHAN FORTRESS</span></span>
+      <span>P.18 – P.19 · 第八篇：1942溃败 vs 1944怒江大反攻深度通讯</span>
+    </div>
+    <div class="kicker">EIGHTH DISPATCH · 从滚龙坡的无影灯火网，算清滇西反攻的惨胜账本</div>
+    <h2 class="headline-lg">怒江两岸的冰火账本：松山“无影灯”火网与“二百人两天”对“十七万人九个月”</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地通讯 · 发自怒江惠通桥与松山滚龙坡】</span>
+      <span>1942年5月3日—5日 vs 1944年5月11日—1945年1月20日 · 中国远征军 × 美军Y部队与第14航空队</span>
+    </div>
+
+    <div class="grid-2col" style="margin-bottom:18px;">
+      <figure class="arch-fig"><img src="assets/map_lungling_ams.jpg" width="1200" height="914" decoding="async" data-asset="map_lungling_ams.jpg" data-caption="美国陆军制图局（AMS）1:250,000 龙陵幅军用地形原图（NG 47-14）：密布的峡谷等高线如实呈现怒江深切河谷、惠通桥、松山、龙陵、高黎贡山与腾冲的天险地貌。（US Army Map Service (AMS NG 47-14)）" alt="美国陆军制图局（AMS）1:250,000 龙陵幅军用地形原图（NG 47-14）：密布的峡谷等高线如实呈现怒江深切河谷、惠通桥、松山、龙陵、高黎贡山与腾冲的天险地貌。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 14 · US ARMY AMS NG 47-14</span>美国陆军制图局（AMS）1:250,000 龙陵幅军用地形原图（NG 47-14）：密布的峡谷等高线如实呈现怒江深切河谷、惠通桥、松山、龙陵、高黎贡山与腾冲的天险地貌。<span class="fig-credit">ARCHIVE: US Army Map Service (AMS NG 47-14) · 1200×914px</span></figcaption></figure>
+      <figure class="arch-fig"><img src="assets/map_salween_may_jun44.jpg" width="641" height="675" decoding="async" data-asset="map_salween_may_jun44.jpg" data-caption="美国陆军战史中心（CMH）《1944年5月11日—6月30日怒江战役原图》：北翼第20集团军翻越高黎贡山直逼腾冲，南翼第11集团军则重兵陷入松山与龙陵胶着。（US Army CMH / Public Domain）" alt="美国陆军战史中心（CMH）《1944年5月11日—6月30日怒江战役原图》：北翼第20集团军翻越高黎贡山直逼腾冲，南翼第11集团军则重兵陷入松山与龙陵胶着。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 15 · US ARMY CMH SALWEEN</span>美国陆军战史中心（CMH）《1944年5月11日—6月30日怒江战役原图》：北翼第20集团军翻越高黎贡山直逼腾冲，南翼第11集团军则重兵陷入松山与龙陵胶着。<span class="fig-credit">ARCHIVE: US Army CMH / Public Domain · 641×675px</span></figcaption></figure>
+    </div>
+
+    <div class="grid-8-4" style="margin-bottom:18px;">
+      <div>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">跨</span>过怒江惠通桥遗址西望，海拔两千二百米的松山像一座横卧在滇缅公路咽喉上的巨型石兽，滚龙坡、大垭口、小松山与黄土坡层层叠叠。一九四四年五月十一日，正值西边英帕尔—科希马激战到白热化、华盛顿以《中美怒江战役协议书》强力催促东西夹击之时，卫立煌麾下中国远征军十六万大军（计入后续增补总规模达十七万至二十万人，辖六个军十六个师）乘皮筏铁舟强渡怒江。然而，这趟从怒江打回畹町国门的反攻路，竟然熬了整整近九个月、付出逾六万官兵伤亡，方在翌年一月二十日收复畹町。把这本血淋淋的账簿翻回两年前——一九四二年五月三日至五日，日军从畹町打到怒江惠通桥，仅仅用了<strong>两天</strong>！</p>
+
+          <h3 class="subhead-ch">一、松山之谜：摄影无影灯式的立体火力网</h3>
+          <p>若想知道九个月为何如此寸步难行，只要爬一趟松山山头便一目了然。盘踞此地整整两年的日军第56师团第113联队及工兵第56联队，绝非按传统思路堆砌几座孤立的钢筋水泥碉堡，而是把现代“网络思维”浇进了整座山腹。据余戈《1944：松山战役笔记》第2章实录，日军在滚龙坡、大垭口、松山、小松山、大寨、黄家水井、黄土坡与马鹿塘织成<strong>七个据点群、四十余座子母堡</strong>，母堡居中、子堡拱卫，山体近乎被掏空成一座“大型蚁巢”，地下坑道四通八达且供电供水俱全；阵地外拉起万余米铁丝网，地面与地下掩埋两套六条炮兵联络电话线，炸掉一处观测哨，整个火控网络依旧毫发无损。</p>
+          <p>《松山战役笔记》第7章引当年陆大教官吴致皋手绘的“龟背”配系图，留下一个读罢令人脊背发寒的比喻：“日军每个阵地上的机枪火力点，均指向四周，以不使本阵地有缺口为原则。而相邻的几个阵地之间，火力则互为侧防、斜防，彻底消灭彼此的火力死角。这个道理，如同摄影术中的布光技巧，有时为拍摄高调子的静物照片，需要放置多个照明灯，意在不让物体留下任何阴影。”战事初开，国军新28师按单点夺城旧法猛冲山顶，先头营虽浴血扑上子高地抵近主堡，却瞬间陷入四周暗堡织成的无影灯火网，“密不透风”，次日拂晓全营二百余人仅余五名伤兵退回（同书第6章）。更阴险的是日军的<strong>反斜面工事</strong>：国军炮火轰鸣时日军缩入深坑道，待炮声一停步兵跃上棱线，日军立即从背面与侧翼钻出扫射。《1944：龙陵会战》第87师详报痛陈其妙诀正在“网状编成”“以点制线，以线制面”。</p>
+          <p>直到第8军副军长李弥接替受挫部队、抵近观察数日，才痛悟“若与敌争夺一山一地得失，中敌计也，须摧毁其工事，肃清其堡垒”（《松山战役笔记》第9章）。远征军改用逐堡剥离、重炮抵近直瞄、火焰喷射器抵孔喷烧，并在八月二十日用百余米坑道填入美制烈性炸药将子高地母堡群凌空掀翻，方于九月七日全歼守敌一千三百二十三人。九月十一日——战火刚熄第四天，第71军官兵便帮镇安街民众小学复课，十岁学童张国龙跟着军人老师大声念出第一课：“人，中国人，我是中国人，我们都是中国人。”（同书第13章）而陈明仁亦把此役血训带到日后的四平，直言坚固工事靠面不靠点线。</p>
+
+          <h3 class="subhead-ch">二、“二百人两天”与“十七万人九个月”的五重制度代差</h3>
+          <p>再把时空拉长，核清口径：一九四二年五月沿着公路狂追入滇的日军全队，是乘一百六十辆汽车摩托化疾进的日军第56师团<strong>坂口支队</strong>（约数千人），但真正冲在最前头、混过并偷渡怒江惠通桥造成决定性惊恐的<strong>先头尖兵确实仅有二百余人</strong>（《松山战役笔记》第1章第36师侦察实估）。何以高黎贡山如此险峻，当年竟挡不住区区二百尖兵？章东磐在云盘已有原文的《父亲的战场·高黎贡山(4)》中亲自手脚并用攀过海拔三千米的绝壁石阶，写下锥心之问：“在这种对防守者极有利的要道阻击，不敢说万夫莫开，只要有两挺轻机枪，再加点手榴弹和飞石，弄死二百鬼子应该不难。关键是，军人没在打仗。”军民失信、组织涣散，天险遂成坦途。</p>
+          <p>而到了一九四四年反攻，美军把现代战争的外围基础设施几乎全数喂到了嘴边：陈纳德的第14航空队垄断天空俯冲轰炸，中央炮兵六十余门重炮集中压制，更有一支长期被国人淡忘的美国陆军<strong>“Y 部队（Y-Force）”</strong>——如章东磐《父亲的战场·寻找少校梅姆瑞(3)》所写，担负着从战术指导、兵器维修、地空联络、兽医粮弹直到一线协同作战。即便坐拥如此绝对海空炮优势，何以三大战场依然打出松山 1:6（远征军投兵23,695人、伤亡约7,774+ vs 日军1,323人，主攻第103师伤亡率56.4%）、腾冲 1:6（我军伤亡18,309–19,368 vs 日死约3,000）、龙芒遮畹 1:3.3（第11集团军伤亡39,757 vs 日约12,204）的高昂学费？</p>
+          <p>摊开战后各师战斗详报与黄杰日记，症结直指五道难以跨越的制度鸿沟：第一，<strong>基层不能独立作战</strong>，黄杰在《龙陵会战》尾篇痛陈“士兵素质太差，离开官长即不能发生力量”，抓壮丁甚至把十三四岁孩子推上前线，而日军连炊事卫生杂兵皆受过完整步兵单兵训练；第二，<strong>步炮空协同脱节与兵站粗疏</strong>，步兵不敢紧贴炮火延伸突入，兵站运来炮弹常附件不全致不炸，新39师第117团更遭己方山炮观测误伤（《父亲的战场·松山(6)》）；第三，<strong>无线电破译泄密</strong>，反攻前设在芒市的日军电台破译了我军密电，精准提前将第56师团六分之五主力堆上高黎贡山，令第20集团军开战一周即遭重创，卫立煌震怒砸翻沙盘（《松山战役笔记》第3章）；第四，<strong>上层番号冗赘与“逐次添油”</strong>，百余名将军指挥六个军十六个师虚额严重，在松山前期又不敢全力一击，只能把新28师一部与第8军分批送进火网；第五，如大观考察 Day 2 录音 <code>261121_1631</code> 李筠教授一针见血所点破的——美军给得了火炮和空投，却替你改造不了前现代军队架构，每一个现代协同动作的磨合，几乎都是拿底层农家子弟的性命交学费。</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/ph_songshan_blast.jpg" width="820" height="668" decoding="async" data-asset="ph_songshan_blast.jpg" data-caption="1944年8月20日，远征军掘进百余米坑道填入美制TNT，将松山主峰子高地日军母堡集群凌空炸上云霄的瞬间。（USAAF / CBI Historical Photo）" alt="1944年8月20日，远征军掘进百余米坑道填入美制TNT，将松山主峰子高地日军母堡集群凌空炸上云霄的瞬间。" loading="lazy"/><figcaption><span class="fig-tag">CBI ARCHIVE · 1944.08.20</span>1944年8月20日，远征军掘进百余米坑道填入美制TNT，将松山主峰子高地日军母堡集群凌空炸上云霄的瞬间。<span class="fig-credit">ARCHIVE: USAAF / CBI Historical Photo · 820×668px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_burma_road_zigzags.jpg" width="820" height="674" decoding="async" data-asset="ph_burma_road_zigzags.jpg" data-caption="盘旋横断山脉间的滇缅公路发卡弯道：1942年日军摩托化尖兵沿路疾进两天至怒江，1944年美援卡车又沿同一险道苦运弹药。（DPLA / NARA）" alt="盘旋横断山脉间的滇缅公路发卡弯道：1942年日军摩托化尖兵沿路疾进两天至怒江，1944年美援卡车又沿同一险道苦运弹药。" loading="lazy"/><figcaption><span class="fig-tag">DPLA ARCHIVE · BURMA ROAD</span>盘旋横断山脉间的滇缅公路发卡弯道：1942年日军摩托化尖兵沿路疾进两天至怒江，1944年美援卡车又沿同一险道苦运弹药。<span class="fig-credit">ARCHIVE: DPLA / NARA · 820×674px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_sherman_junction.jpg" width="820" height="661" decoding="async" data-asset="ph_sherman_junction.jpg" data-caption="1945年1月，中印公路与老滇缅公路芒友会师咽喉处，中美官兵驾驶谢尔曼坦克共同警戒通往中国的道路。（NARA US Signal Corps）" alt="1945年1月，中印公路与老滇缅公路芒友会师咽喉处，中美官兵驾驶谢尔曼坦克共同警戒通往中国的道路。" loading="lazy"/><figcaption><span class="fig-tag">NARA SC 201565 · JAN 1945</span>1945年1月，中印公路与老滇缅公路芒友会师咽喉处，中美官兵驾驶谢尔曼坦克共同警戒通往中国的道路。<span class="fig-credit">ARCHIVE: NARA US Signal Corps · 820×661px</span></figcaption></figure>
+
+        <div class="caveat-box">
+          <strong>【记者史料边界注记】</strong><br>
+          查验云盘 <code>行前资料/滇西抗战书目/父亲的战场.mobi</code>（384 KB，正文 77,996 字）发现，该电子书虽列全书总目，正文实为网络残本，<strong>缺失原书《滇缅路》（山西人民出版社版 p.151–164）及《双虹桥》等篇</strong>。故本篇严格引用该电子书现有原文（《高黎贡山(4)》《寻找少校梅姆瑞(3)》《松山(6)》），并结合完整版《松山战役笔记》《龙陵会战》核定精准兵力与战损口径；原书《滇缅路》逐字引文待查纸书全本补录。
+        </div>
+      </div>
+    </div>
+
+    <div class="svg-panel light">
+  <div class="svg-panel-title" style="color:#141414;">【战史账本图解】1942 两日崩盘 vs 1944 九月“啃骨头”的战损交换比</div>
+  <svg viewBox="0 0 920 265" role="img" aria-label="1942崩溃与1944滇西反攻时间人力与战损对比图">
+    <!-- Row 1: Duration & Scale -->
+    <text x="12" y="28" fill="#141414" font-size="13" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">1. 时空密度对比：畹町 ↔ 怒江惠通桥</text>
+    <text x="12" y="54" fill="#3D3B37" font-size="12" font-family="Noto Sans CJK SC, sans-serif">1942.05 日军渡桥突进 (先头尖兵 ~200 人 / 坂口支队160车)</text>
+    <rect x="440" y="40" width="22" height="18" fill="#E90606" rx="2"/>
+    <text x="470" y="54" fill="#E90606" font-size="12.5" font-weight="800" font-family="JetBrains Mono, monospace">2 天 (5月3日–5日)</text>
+
+    <text x="12" y="84" fill="#3D3B37" font-size="12" font-family="Noto Sans CJK SC, sans-serif">1944.05–1945.01 远征军反攻 (16–20 万大军 + 美空军/Y部队)</text>
+    <rect x="440" y="70" width="360" height="18" fill="#141414" rx="2"/>
+    <text x="808" y="84" fill="#141414" font-size="12.5" font-weight="800" font-family="JetBrains Mono, monospace">~9 个月 (254天)</text>
+
+    <line x1="12" y1="106" x2="908" y2="106" stroke="#D3CBC0"/>
+
+    <!-- Row 2: Three Battlefronts Casualties -->
+    <text x="12" y="130" fill="#141414" font-size="13" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">2. 滇西大反攻三大战场中外双方战损比（均含美军制空权与重炮支援下）</text>
+
+    <text x="12" y="158" fill="#141414" font-size="12.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">松山 (19:1–25:1)</text>
+    <rect x="195" y="144" width="385" height="18" fill="#E90606" rx="2"/>
+    <rect x="584" y="144" width="66" height="18" fill="#334155" rx="2"/>
+    <text x="658" y="158" fill="#141414" font-size="12" font-family="JetBrains Mono, monospace">国军伤亡 7,774+ vs 日军 1,323 (约 6:1)</text>
+
+    <text x="12" y="192" fill="#141414" font-size="12.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">腾冲 (~25:1 围攻)</text>
+    <rect x="195" y="178" width="465" height="18" fill="#E90606" rx="2"/>
+    <rect x="664" y="178" width="76" height="18" fill="#334155" rx="2"/>
+    <text x="748" y="192" fill="#141414" font-size="12" font-family="JetBrains Mono, monospace">国军 1.83–1.94万 vs 日 ~3,000 (约 6:1)</text>
+
+    <text x="12" y="226" fill="#141414" font-size="12.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">龙芒遮畹 (11集团军)</text>
+    <rect x="195" y="212" width="490" height="18" fill="#E90606" rx="2"/>
+    <rect x="689" y="212" width="148" height="18" fill="#334155" rx="2"/>
+    <text x="195" y="250" fill="#3D3B37" font-size="12" font-family="JetBrains Mono, monospace">我军伤亡 39,757 人 (含失踪3,540) vs 日军约 12,204 人 (约 3.3:1) · ■ 红=远征军伤亡  ■ 灰=日军</text>
+  </svg>
+</div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与印缅、太平洋战局的互动关系 · THEATER INTERACTION</div>
+      <p>怒江东岸的血战与西岸印缅的拉锯始终呼吸相通。五月十一日远征军冒着雨季强渡怒江，正是为了配合英帕尔解围与史迪威猛攻密支那，死死牵住日军第56师团不得西援；而到了七月三日乌号在英帕尔彻底崩盘后，辻政信被火速东调龙陵发动狭义<strong>“断作战”</strong>，倾缅甸方面军残余机动兵力三度反扑龙陵，致使第11集团军苦战至十一月方克龙陵、直至一九四五年一月二十七日才与驻印军在芒友会师。滇西之所以慢、之所以惨，既源于自身前现代军制的五重瓶颈，也承接了印缅败退日军最后反扑的全部余震。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 08: SONGSHAN &amp; THE SALWEEN LEDGER</span>
+      <span>P.19</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread" id="spread-11" data-page="P.20–21 · DISPATCH 09" data-title="第九篇：血酒、钞票与背后的枪口——松山半山坡上的文明切片">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 09 · DESACRALIZED ANATOMY OF BATTLEFIELD MOBILIZATION</span></span>
+      <span>P.20 – P.21 · 第九篇：去道德化的战场底层实录</span>
+    </div>
+    <div class="kicker">NINTH DISPATCH · 撤去歌功颂德的滤镜，直面制度信用黑洞中的赴死之人</div>
+    <h2 class="headline-lg">血酒、钞票与背后的枪口：松山半山坡上的文明切片</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【战地特写 · 发自松山子高地与龙芒遮畹反攻线】</span>
+      <span>1944年6月—8月21日 · 第71军、第8军与美军联络官同场纪实</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:18px;">
+      <div>
+        <div class="prose-2col">
+          <p class="dropcap"><span class="dropcap-char">在</span>战后几十年的纪念碑与影视剧里，人们习惯用最纯粹、最崇高的“爱国热情与视死如归”去擦亮松山与腾冲的每一块石头。可真正走过前线、翻过当年老兵口述与阵中日记的记者，却不敢用廉价的道德颂歌去遮盖泥土下的真实呼吸。因为《1944：松山战役笔记》与《父亲的战场》白纸黑字保留下来的三件沉重物证——<strong>公鸡血酒、成箱关金票与背后架起的督战队机枪</strong>——讲出的其实是另一段更残酷、也更令人心碎的体制真相。</p>
+
+          <h3 class="subhead-ch">一、过江前的公鸡血酒</h3>
+          <p>一九四四年六月，第8军增援松山渡过怒江前夕，江畔摆开誓师台。第103师第308团士兵<strong>袁德均</strong>几十年后回忆起那一刻，没有半句高调修饰：“过江前，我们军长何绍周、副军长李弥都讲了话。他们讲话的中心意思就是让大家不怕死，抗日救国。誓师大会后就打牙祭，吃肉，喝壮行酒。排里分了一坛烧酒，排长派人买了一只公鸡，宰了，弟兄们一起喝鸡血酒。我喝着喝着就哭了。我想这回准得死在江对面，我倒不是怕死，是因为再也回不到家乡了。”（《松山战役笔记》第6章）台上讲的是现代民族国家的“抗日救国”，台下维系农家子弟心理仪式、陪他们上路的，却仍是千年未变的“打牙祭、宰公鸡、歃血酒、客死不归乡”的传统江湖哀歌。</p>
+
+          <h3 class="subhead-ch">二、捆在腰间的关金票与雪片钞票</h3>
+          <p>苦战拖进八月下旬，松山子高地反复拉锯，主力流血几尽，空口誓师早已失效。八月二十一日，荣誉第3团挑出中校营长陈载经率领的三十名敢死队员再度反攻子高地。出发前，副师长王景渊命随员抬出几个沉甸甸的大木箱当场掀盖——里面塞满簇新的“关金票”（海关金单位兑换券，一元折合法币二十元）。王副师长当众宣布：今日每人暂发五千元，夺下子高地再补五千元（合计一万元关金票，折合法币二十万元）；随后给每人发了一张<strong>蓝包袱皮</strong>，让士兵把厚厚一沓钞票包严实、背在身上（《松山战役笔记》第11章，据荣3团上尉副官崔继圣回忆）。</p>
+          <p>章东磐在《父亲的战场·松山（5）–（6）》中读到此处，几乎拍案而痛：“当过兵的人都知道，任何战斗发动前，第一个命令都是‘轻装’！因为在命悬一线的时刻，坠断游丝一样生机的可能就是重了一个铜板的分量，没能越过死亡之渊。可当年几乎所有的士兵都用包袱皮把纸钞裹好，系在了身上。”当天夜里日军大举反扑，恶战之后重伤幸存的营长陈载经倒在血泊里，指着身旁战友的尸体和满地散落的关金票欲说无言；而戈叔亚转述亲历者目睹的画面更令人毕生难忘——<strong>“在炮火轰炸的旋流与烟雾中，满山坡上都飞动着断体残肢和雪片一样的纸钞。”</strong></p>
+
+          <h3 class="subhead-ch">三、哭泣的少年兵与背后的枪口</h3>
+          <p>当血酒与钞票仍压不住迎面扫来的无影灯机枪火网时，背后架起的督战队便构成了最冷酷的铁底。第71军第84团上等兵<strong>孟存美</strong>口述直白得令人窒息：“也来不及有什么想法，后面有督战队的机枪架着，横竖逃也是死，冲也是死，倒不如冲上去死了就算了。”（《松山战役笔记》第4章）连山上的对手日军守兵<strong>早见正则</strong>都看得心惊：“当时，我看到一个十二三岁模样的孩子顺着机枪阵地爬了上来，他后面还跟着一个握手枪督战的军官。有的少年还站在那里哭，既不下去也不上来。”（同书第8章）腾冲攻城一线，预2师第4团特务排同样奉命充当督战队，明令“不论什么人有后逃者就地枪决”（《腾冲之围》第44章）。</p>
+
+          <h3 class="subhead-ch">四、制度信用黑洞：为何必须“即时现货结算”</h3>
+          <p>切莫轻率责骂那些把关金票死死绑在腰上的底层士兵贪财！若放进“文明的账本”里细算，那恰恰是他们在<strong>国家基层行政与抚恤信用彻底破产</strong>下的清醒理性。现代正规军的军饷与抚恤依托户籍兵籍账册、银行汇兑与国家长期信用——士兵纵使战死，家中妻儿亦能凭名册领足抚恤。而在一九四四年的国军体制内，吃空额、层层克扣乃至战后虚报阵亡名额销账司空见惯（《松山战役笔记》尾章注[27]直引蒋介石日记与第8军“阵亡 3,145 名反多于负伤 2,929 名”的反常比例）；相比日方一千二百六十名阵亡者留有逐人可稽的名簿，中方底层壮丁连姓名往往都湮灭无闻。士兵心里比谁都透亮：<strong>若不把纸钞捆在自己身上，一旦倒在山腰，这笔卖命钱既到不了家乡老母手里，连自己是谁都不会有人记得！</strong></p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_salween_end_44_45.jpg" width="639" height="562" decoding="async" data-asset="map_salween_end_44_45.jpg" data-caption="美国陆军战史中心（CMH）《1944年11月3日—1945年1月27日怒江战役终局图》：记录血战过松山后，远征军第11集团军各军沿龙陵、芒市、遮放、畹町步步推进直至芒友会师的最后一段血路。（US Army CMH / Public Domain）" alt="美国陆军战史中心（CMH）《1944年11月3日—1945年1月27日怒江战役终局图》：记录血战过松山后，远征军第11集团军各军沿龙陵、芒市、遮放、畹町步步推进直至芒友会师的最后一段血路。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 16 · US ARMY CMH SALWEEN END</span>美国陆军战史中心（CMH）《1944年11月3日—1945年1月27日怒江战役终局图》：记录血战过松山后，远征军第11集团军各军沿龙陵、芒市、遮放、畹町步步推进直至芒友会师的最后一段血路。<span class="fig-credit">ARCHIVE: US Army CMH / Public Domain · 639×562px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_first_convoy_yunnan.jpg" width="820" height="1040" decoding="async" data-asset="ph_first_convoy_yunnan.jpg" data-caption="1945年1月底，畹町与滇西百姓拥簇在近三年来首支从印度开抵中国的领队吉普车前，头顶高悬欢迎中印公路通车横幅——欢呼背后，是六万余名远征军将士倒在怒江两岸山坡上的沉重代价（NARA SC 201567）。（NARA US Signal Corps）" alt="1945年1月底，畹町与滇西百姓拥簇在近三年来首支从印度开抵中国的领队吉普车前，头顶高悬欢迎中印公路通车横幅——欢呼背后，是六万余名远征军将士倒在怒江两岸山坡上的沉重代价（NARA SC 201567）。" loading="lazy"/><figcaption><span class="fig-tag">NARA SC 201567 · FIRST CONVOY TO YUNNAN</span>1945年1月底，畹町与滇西百姓拥簇在近三年来首支从印度开抵中国的领队吉普车前，头顶高悬欢迎中印公路通车横幅——欢呼背后，是六万余名远征军将士倒在怒江两岸山坡上的沉重代价（NARA SC 201567）。<span class="fig-credit">ARCHIVE: NARA US Signal Corps · 820×1040px</span></figcaption></figure>
+        <div class="pull-quote">
+          “在炮火轰炸的旋流与烟雾中，满山坡上都飞动着断体残肢和雪片一样的纸钞……它教我们学会正视历史，永远不要掩盖自己天大的无能。”
+          <cite>—— 章东磐《父亲的战场·松山（6）》</cite>
+        </div>
+        <div class="fact-box" style="margin-bottom:0;">
+          <h4>同山三制 · 1944年8月21日下午的文明照面</h4>
+          <p style="margin-bottom:8px;">《松山战役笔记》第11章定格了同一个下午发生在荣3团指挥所前的震撼切片，三种战争机器在同一座红土山头迎面相撞：</p>
+          <ul>
+            <li><strong>中国农军</strong>：现代民族认同尚未穿透底层壮丁，被迫用鸡血酒、成箱关金票与督战队填补组织信用黑洞。</li>
+            <li><strong>美军联络官（温夏克少校等）</strong>：目睹悲壮场面后出于现代职业军人荣誉与契约精神，竟挥拳质问为何不许他们加入敢死队。</li>
+            <li><strong>日军守兵</strong>：依靠高度现代国家户籍连坐与武士道耻感狂热，死守地堡网至几乎全员玉碎。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="linkage-note">
+      <div class="ln-kicker">与全局战力对比的深层互动 · SYSTEMIC LINKAGE</div>
+      <p>把这一幕放回整本特刊的宏大对照中，一切谜底便彻底敞亮：西边英印第14集团军在英帕尔与科希马能够顶住断路、从容实施八十六天大空运与五万五千人逆向疏散，靠的不仅是头顶上的 C-47，更是一整套严密的现代兵籍医疗、军邮薪饷、步坦空协同与行政信用体系；而东岸怒江上，即使美军第14航空队和 Y 部队把最先进的空中火力与火箭筒递进手里，一个前现代动员体制的制度欠账，终究只能由最无权无势的农家子弟与十二三岁少年兵拿性命去一笔笔偿还。</p>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 09: WINE, BANKNOTES &amp; BLOCKING DETACHMENTS</span>
+      <span>P.21</span>
+    </div>
+  </div>
+</section>
+
+<section class="spread dark-spread" id="spread-12" data-page="P.22–24 · DISPATCH 10 &amp; FOLIO" data-title="第十篇：顺濞河上的残钢与和顺暗房 · 全刊42帧历史地图与影集">
+  <div class="spread-inner">
+    <div class="folio-bar">
+      <span><span class="folio-red">DISPATCH 10 · CLOSING ESSAY &amp; 42-PLATE ARCHIVAL FOLIO</span></span>
+      <span>P.22 – P.24 · 第十篇：胜备桥百年去向、和顺“第三持存”与全刊历史图集</span>
+    </div>
+    <div class="kicker">TENTH DISPATCH · 当炮声远去，钢铁与底片如何在西南走廊上留存余生</div>
+    <h2 class="headline-lg" style="color:#FFFFFF;">顺濞河上的残钢与和顺暗房：胜备桥百年身世、走廊准租与“第三持存”</h2>
+    <div class="dateline">
+      <span class="dateline-loc">【终篇行记 · 发自大理顺濞河畔、腾冲和顺与瑞丽江国门】</span>
+      <span>1938—1945—1965—2026 · 跨百年西南走廊基础设施与民间记忆考</span>
+    </div>
+
+    <div class="grid-7-5" style="margin-bottom:22px;">
+      <div>
+        <div class="prose-2col" style="column-rule-color:var(--dark-rule);">
+          <p class="dropcap"><span class="dropcap-char">把</span>目光从一九四四年的枪炮硝烟里抽回来，重新踩上滇西高原的柏油与土石老路。去年十一月十七至十九日自驾下关至保山途中，车行至原滇缅公路四百九十一点六二五公里处、大理漾濞与永平交界的顺濞河畔，山谷里孤零零横着一座半穿式钢桁构石台木面老桥——当地人唤作<strong>胜备桥</strong>（正式工程名<strong>顺濞钢架桥</strong>，全长四十六点八米、净跨三十六米、宽四点五米）。车轮缓慢碾过木板桥面，底下的铆钉钢梁发出低沉厚重的吱呀回声。</p>
+          <p>查核云南地方交通志与本次考察路书（节点 <code>P07</code>），这座老桥藏着一段令人唏嘘的“死里逃生”身世：一九四二年四月由工程师黄京群等人动工兴建时，滇缅战火正烈、外援钢材断绝，它的上部核心钢桁架并非新购，而是<strong>专门从屡遭日机轰炸断折坠入澜沧江的功果桥（昌淦桥）水底打捞上来的残存钢材</strong>转运重拼而成，几经续建终于一九四四年六月正式通车，全力扛起了滇西大反攻的军运重担。颇为奇妙的是，十一月十九日你专门多绕了六十公里去寻访澜沧江上的功果桥老址，只见碧波荡漾、原址早已被水电站蓄水淹没（<code>261120_0511.md</code>）；殊不知前一天从车底轰隆掠过的胜备桥钢骨，正是当年功果桥在水底复活的血脉——它也成为整条滇缅公路上迄今<strong>唯一一座保持原貌并仍在通车使用的抗战老钢架桥</strong>。</p>
+          <p>在滇西行脚与口述笔记中，还流传着一桩极富冷战穿透力的掌故：当年滇缅公路上类似的抗战钢桥曾有九十多座，但到了后来抗美援越年代，除了胜备桥之外，其余竟全部拆运送往了越南战场。本着记者求真不妄断的准则，必须在此透明标明史料边界：云盘所存 <code>父亲的战场.mobi</code> 虽有《功果桥》四节，却因残本缺失《滇缅路》原章（p.151–164），公开桥梁史志亦尚未查见“九十余座拆调越南”的精确清单与调拨文号，尚待补查纸书全本与《云南省志·交通志》逐字落实。但放进冷战史的宏观脉络里，这一传闻的军工逻辑极为自洽：一九三八年抢通滇缅路时多数为木桥石桥，直至一九四四—四五年美军工程兵扩建复线才成批预置架设大量制式装配式钢桁桥（贝雷桥类）；一九六五—七三年抗美援越期间中国派出逾三十二万人次铁道与工程兵入越抢修“随炸随修”的北越桥梁，从近邻前沿云南拆调标准战备钢桥驰援越北完全合乎调度常理——唯独胜备桥这副“从功果桥水底打捞拼凑的非美军标准件地方钢骨”，加上日后国道改线绕行，竟阴差阳错成了留守山坳的孤本活化石。</p>
+          <p>行脚的最后三天（十一月二十四至二十七日），我们一路南下盈江、瑞丽姐告与畹町。今日瑞丽江中国一侧竖起三道高墙，姐告商铺十去其八，昔日名震天下的畹町口岸降格冷落、高铁绕行（<code>261127_0801–0809</code>）；再回想十八日在铁丝窝见到的南侨机工荒坟只余一块孤零木牌，与二十三日在<strong>腾冲和顺古镇</strong>看到的截然不同——一九二三年华侨集资建起胡适题匾、藏书两万册逼近上海同济大学的乡村图书馆，一九四四年初秋张家药铺暗房里冒死秘藏下九十二张远征军黑白底片（《父亲的战场·寻找少校梅姆瑞(1)》）。</p>
+          <p>至此，整趟考察的三把理论钥匙终于在历史与现实之间严丝合缝地合拢了：<strong>① 准租（Quasi-Rent）</strong>说明，六百八十五公里山地走廊的命脉不在路基，而在万里之外的海港、油管与跨境流动，一旦仰光被断或边境高墙竖起，走廊价值便骤然枯萎；<strong>② 中介穿透（Intermediation）</strong>说明，李根源一纸《告滇西父老书》虽能凝聚地方士绅，却无法替前现代国家把现代兵籍与抚恤信用穿透到农家壮丁身上，于是才有了二百人两天崩盘与十七万人九个月鸡血酒、关金票、督战队的悲剧；<strong>③ 第三持存（Tertiary Retention）</strong>则说明，宏大战争机器不断征收、拆解并遗弃铁桥与人命，唯有扎根马帮商贸与地方社会资本的和顺图书馆与张家暗房底片，才为动荡历史留住了不曾熄灭的微弱火种与余生尊严。</p>
+        </div>
+      </div>
+
+      <div>
+        <figure class="arch-fig"><img src="assets/map_hump_burma_road.jpg" width="1080" height="768" decoding="async" data-asset="map_hump_burma_road.jpg" data-caption="驼峰航线、雷多（中印）公路与滇缅公路多维交通网历史原图：呈现加尔各答、阿萨姆、雷多、密支那、畹町、保山至昆明的百年地缘走廊全景。（Wikimedia / USAAF Archive）" alt="驼峰航线、雷多（中印）公路与滇缅公路多维交通网历史原图：呈现加尔各答、阿萨姆、雷多、密支那、畹町、保山至昆明的百年地缘走廊全景。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 17 · HUMP &amp;amp; BURMA ROAD</span>驼峰航线、雷多（中印）公路与滇缅公路多维交通网历史原图：呈现加尔各答、阿萨姆、雷多、密支那、畹町、保山至昆明的百年地缘走廊全景。<span class="fig-credit">ARCHIVE: Wikimedia / USAAF Archive · 1080×768px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/map_burma_ledo_44_45.jpg" width="539" height="900" decoding="async" data-asset="map_burma_ledo_44_45.jpg" data-caption="1944–1945年雷多公路与滇缅公路贯通军事路线图：标示盟军如何绕开沦陷的仰光港，在印缅高山丛林间硬生生接通陆空双动脉。（US Army CBI Historical Map）" alt="1944–1945年雷多公路与滇缅公路贯通军事路线图：标示盟军如何绕开沦陷的仰光港，在印缅高山丛林间硬生生接通陆空双动脉。" loading="lazy"/><figcaption><span class="fig-tag">HISTORICAL MAP 18 · LEDO–BURMA ROAD 1944–45</span>1944–1945年雷多公路与滇缅公路贯通军事路线图：标示盟军如何绕开沦陷的仰光港，在印缅高山丛林间硬生生接通陆空双动脉。<span class="fig-credit">ARCHIVE: US Army CBI Historical Map · 539×900px</span></figcaption></figure>
+        <figure class="arch-fig"><img src="assets/ph_burma_road_workers.jpg" width="820" height="672" decoding="async" data-asset="ph_burma_road_workers.jpg" data-caption="1938年云南二十万民工依靠铁锤、石碾与血肉双手开凿滇缅公路旧照——胜备桥的钢骨与这批无名筑路人的汗水共同构成走廊的肉身。（CBI Historical Photo）" alt="1938年云南二十万民工依靠铁锤、石碾与血肉双手开凿滇缅公路旧照——胜备桥的钢骨与这批无名筑路人的汗水共同构成走廊的肉身。" loading="lazy"/><figcaption><span class="fig-tag">CBI ARCHIVE · 1938 BURMA ROAD</span>1938年云南二十万民工依靠铁锤、石碾与血肉双手开凿滇缅公路旧照——胜备桥的钢骨与这批无名筑路人的汗水共同构成走廊的肉身。<span class="fig-credit">ARCHIVE: CBI Historical Photo · 820×672px</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div style="border-top:2px solid #353B48;padding-top:22px;margin-top:8px;">
+      <div class="kicker">COMPLETE ARCHIVAL FOLIO · 全刊 42 帧真实历史军事地图与战地原照总览（零3D截图）</div>
+      <h3 class="headline-md" style="color:#FFFFFF;margin-bottom:10px;">历史军事图与战地影集分类检索（点击任意图版开启高清放大灯箱）</h3>
+      <div class="filter-tabs" role="tablist">
+        <button class="filter-tab active" data-cat="all">全部历史图版 (42)</button>
+        <button class="filter-tab" data-cat="historical_map">二战历史军事地图 (18)</button>
+        <button class="filter-tab" data-cat="burma">印缅战场战地原照 (15)</button>
+        <button class="filter-tab" data-cat="yunnan">滇西、通道与人物档案 (9)</button>
+      </div>
+
+      <div id="archiveGallery" class="gallery-grid" style="margin-bottom:30px;">
+        <div class="gal-card" data-asset="map_loc_1942_43.jpg" data-cat="historical_map"><img alt="1942–1943年东南亚盟军交通与补给线总图（USMA 西点军校战史图集）" data-caption="1942–1943年东南亚盟军交通与补给线总图（USMA 西点军校战史图集）（USMA / Public Domain）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1942–1943年东南亚盟军交通与补给线总图（USMA 西点军校战史图集）</div></div><div class="gal-card" data-asset="map_burma_oct43_may44.jpg" data-cat="historical_map"><img alt="1943年10月–1944年5月：若开后勤堡垒战、星期四行动与英帕尔—科希马战线（USMA）" data-caption="1943年10月–1944年5月：若开后勤堡垒战、星期四行动与英帕尔—科希马战线（USMA）（USMA / Public Domain）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1943年10月–1944年5月：若开后勤堡垒战、星期四行动与英帕尔—科希马战线（USMA）</div></div><div class="gal-card" data-asset="map_raf_imphal_kohima.jpg" data-cat="historical_map"><img alt="1944年3–4月日军进攻英帕尔与科希马态势图（英国皇家空军战史档案）" data-caption="1944年3–4月日军进攻英帕尔与科希马态势图（英国皇家空军战史档案）（RAF Historical Branch / IWM）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年3–4月日军进攻英帕尔与科希马态势图（英国皇家空军战史档案）</div></div><div class="gal-card" data-asset="map_kohima_wire_1944.jpg" data-cat="historical_map"><img alt="1944年4月科希马战役战时新闻电讯地图（标示迪马普尔铁路与科希马垭口）" data-caption="1944年4月科希马战役战时新闻电讯地图（标示迪马普尔铁路与科希马垭口）（1944 Wire Service Archive）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年4月科希马战役战时新闻电讯地图（标示迪马普尔铁路与科希马垭口）</div></div><div class="gal-card" data-asset="map_burma_jun44_may45.jpg" data-cat="historical_map"><img alt="1944年6月–1945年5月盟军第三次缅甸战役与中印公路贯通总图（USMA）" data-caption="1944年6月–1945年5月盟军第三次缅甸战役与中印公路贯通总图（USMA）（USMA / Public Domain）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年6月–1945年5月盟军第三次缅甸战役与中印公路贯通总图（USMA）</div></div><div class="gal-card" data-asset="map_salween_may_jun44.jpg" data-cat="historical_map"><img alt="1944年5月11日–6月30日怒江战役态势图：高黎贡山、腾冲与松山（美国陆军战史中心）" data-caption="1944年5月11日–6月30日怒江战役态势图：高黎贡山、腾冲与松山（美国陆军战史中心）（US Army CMH / Public Domain）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年5月11日–6月30日怒江战役态势图：高黎贡山、腾冲与松山（美国陆军战史中心）</div></div><div class="gal-card" data-asset="map_salween_end_44_45.jpg" data-cat="historical_map"><img alt="1944年11月–1945年1月怒江战役终局图：龙陵、芒市、遮放、畹町与芒友会师（US Army CMH）" data-caption="1944年11月–1945年1月怒江战役终局图：龙陵、芒市、遮放、畹町与芒友会师（US Army CMH）（US Army CMH / Public Domain）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年11月–1945年1月怒江战役终局图：龙陵、芒市、遮放、畹町与芒友会师（US Army CMH）</div></div><div class="gal-card" data-asset="map_hump_burma_road.jpg" data-cat="historical_map"><img alt="驼峰航线、雷多（中印）公路与滇缅公路多维补给网络总览图" data-caption="驼峰航线、雷多（中印）公路与滇缅公路多维补给网络总览图（Wikimedia / USAAF Archive）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 驼峰航线、雷多（中印）公路与滇缅公路多维补给网络总览图</div></div><div class="gal-card" data-asset="ph_salween_bridge.jpg" data-cat="yunnan"><img alt="1944年夏，中国远征军列队通过1942年被炸毁的怒江惠通桥遗址处临时悬索浮桥（NARA SC 193045-S）" data-caption="1944年夏，中国远征军列队通过1942年被炸毁的怒江惠通桥遗址处临时悬索浮桥（NARA SC 193045-S）（NARA US Signal Corps）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1944年夏，中国远征军列队通过1942年被炸毁的怒江惠通桥遗址处临时悬索浮桥（NARA SC 193045-S）</div></div><div class="gal-card" data-asset="ph_songshan_blast.jpg" data-cat="yunnan"><img alt="1944年8月20日，远征军坑道掘进爆破松山主峰子高地日军母堡瞬间" data-caption="1944年8月20日，远征军坑道掘进爆破松山主峰子高地日军母堡瞬间（USAAF / CBI Historical Photo）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1944年8月20日，远征军坑道掘进爆破松山主峰子高地日军母堡瞬间</div></div><div class="gal-card" data-asset="ph_pipeline_6in.jpg" data-cat="yunnan"><img alt="1944年，加尔各答至昆明6英寸援华输油管道跨越缅北河谷悬索架设现场（NARA SC 374713）" data-caption="1944年，加尔各答至昆明6英寸援华输油管道跨越缅北河谷悬索架设现场（NARA SC 374713）（NARA US Signal Corps）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1944年，加尔各答至昆明6英寸援华输油管道跨越缅北河谷悬索架设现场（NARA SC 374713）</div></div><div class="gal-card" data-asset="ph_hump_c46.jpg" data-cat="yunnan"><img alt="C-46“突击队员”重型运输机飞越喜马拉雅南麓驼峰航线" data-caption="C-46“突击队员”重型运输机飞越喜马拉雅南麓驼峰航线（USAAF / Air Force History）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> C-46“突击队员”重型运输机飞越喜马拉雅南麓驼峰航线</div></div><div class="gal-card" data-asset="ph_burma_road_workers.jpg" data-cat="yunnan"><img alt="1938年云南二十万民工依靠铁锤、石碾与双手在横断山悬崖开凿滇缅公路" data-caption="1938年云南二十万民工依靠铁锤、石碾与双手在横断山悬崖开凿滇缅公路（CBI Historical Photo）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1938年云南二十万民工依靠铁锤、石碾与双手在横断山悬崖开凿滇缅公路</div></div><div class="gal-card" data-asset="ph_burma_road_zigzags.jpg" data-cat="yunnan"><img alt="滇缅公路盘山发卡弯道“二十四道拐”美援军车队蜿蜒爬坡" data-caption="滇缅公路盘山发卡弯道“二十四道拐”美援军车队蜿蜒爬坡（DPLA / NARA）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 滇缅公路盘山发卡弯道“二十四道拐”美援军车队蜿蜒爬坡</div></div><div class="gal-card" data-asset="ph_sherman_junction.jpg" data-cat="yunnan"><img alt="1945年1月，中印公路与老滇缅公路芒友会师咽喉处，中美官兵驾驶谢尔曼坦克警戒（NARA SC 201565）" data-caption="1945年1月，中印公路与老滇缅公路芒友会师咽喉处，中美官兵驾驶谢尔曼坦克警戒（NARA SC 201565）（NARA US Signal Corps）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1945年1月，中印公路与老滇缅公路芒友会师咽喉处，中美官兵驾驶谢尔曼坦克警戒（NARA SC 201565）</div></div><div class="gal-card" data-asset="ph_first_convoy_yunnan.jpg" data-cat="yunnan"><img alt="1945年1月底，睽违近三年后首支从印度出发抵达云南畹町的盟军车队被当地村民团团围住（NARA SC 201567）" data-caption="1945年1月底，睽违近三年后首支从印度出发抵达云南畹町的盟军车队被当地村民团团围住（NARA SC 201567）（NARA US Signal Corps）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1945年1月底，睽违近三年后首支从印度出发抵达云南畹町的盟军车队被当地村民团团围住（NARA SC 201567）</div></div><div class="gal-card" data-asset="ph_arakan_obs.jpg" data-cat="burma"><img alt="1944年2月若开前线，印第7师锡克族官兵在雅格道克山口前哨观察“后勤堡垒”外围日军动向（IWM）" data-caption="1944年2月若开前线，印第7师锡克族官兵在雅格道克山口前哨观察“后勤堡垒”外围日军动向（IWM）（Imperial War Museum）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年2月若开前线，印第7师锡克族官兵在雅格道克山口前哨观察“后勤堡垒”外围日军动向（IWM）</div></div><div class="gal-card" data-asset="p01_slim.jpg" data-cat="burma"><img alt="威廉·斯利姆中将（盟军第14集团军司令） · IWM SE3310" data-caption="威廉·斯利姆中将（盟军第14集团军司令） · IWM SE3310（William Slim (IWM SE3310)）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 威廉·斯利姆中将（盟军第14集团军司令） · IWM SE3310</div></div><div class="gal-card" data-asset="p01_mutaguchi.jpg" data-cat="burma"><img alt="牟田口廉也中将（日军第15军司令官） · 档案照片" data-caption="牟田口廉也中将（日军第15军司令官） · 档案照片（Mutaguchi Renya）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 牟田口廉也中将（日军第15军司令官） · 档案照片</div></div><div class="gal-card" data-asset="p02_adminbox_drop.jpg" data-cat="burma"><img alt="1944年2月 · C-47 运输机向辛泽亚“后勤堡垒”空投补给 · IWM" data-caption="1944年2月 · C-47 运输机向辛泽亚“后勤堡垒”空投补给 · IWM（IWM）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年2月 · C-47 运输机向辛泽亚“后勤堡垒”空投补给 · IWM</div></div><div class="gal-card" data-asset="p03_gliders.jpg" data-cat="burma"><img alt="1944年3月 · “星期四行动”C-47 拖曳滑翔机飞越边境 · USAAF" data-caption="1944年3月 · “星期四行动”C-47 拖曳滑翔机飞越边境 · USAAF（USAAF）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年3月 · “星期四行动”C-47 拖曳滑翔机飞越边境 · USAAF</div></div><div class="gal-card" data-asset="p03_broadway.jpg" data-cat="burma"><img alt="1944年3月 · 敌后“百老汇”野战空降基地（Chindit &amp; USAAF）" data-caption="1944年3月 · 敌后“百老汇”野战空降基地（Chindit &amp; USAAF）（Chindit &amp; USAAF）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年3月 · 敌后“百老汇”野战空降基地（Chindit &amp; USAAF）</div></div><div class="gal-card" data-asset="p04_tiddim.jpg" data-cat="burma"><img alt="1944年3月 · 提丁公路悬崖山道（印第17师携重炮突围） · IWM" data-caption="1944年3月 · 提丁公路悬崖山道（印第17师携重炮突围） · IWM（IWM）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年3月 · 提丁公路悬崖山道（印第17师携重炮突围） · IWM</div></div><div class="gal-card" data-asset="p04_shenam.jpg" data-cat="burma"><img alt="1944年春 · 申南鞍部（Shenam Saddle）守卫帕勒尔机场高地 · IWM IND3714" data-caption="1944年春 · 申南鞍部（Shenam Saddle）守卫帕勒尔机场高地 · IWM IND3714（IWM IND3714）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年春 · 申南鞍部（Shenam Saddle）守卫帕勒尔机场高地 · IWM IND3714</div></div><div class="gal-card" data-asset="p05_dakota_imphal.jpg" data-cat="burma"><img alt="1944年3月 · 战史首次整师空运：印第5师紧急驰援英帕尔与科希马 · IWM CF145" data-caption="1944年3月 · 战史首次整师空运：印第5师紧急驰援英帕尔与科希马 · IWM CF145（IWM CF145）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年3月 · 战史首次整师空运：印第5师紧急驰援英帕尔与科希马 · IWM CF145</div></div><div class="gal-card" data-asset="p06_kohima_tennis.jpg" data-cat="burma"><img alt="1944年4月 · 科希马副专员官邸网球场焦土阵地 · IWM IND3483" data-caption="1944年4月 · 科希马副专员官邸网球场焦土阵地 · IWM IND3483（IWM IND3483）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年4月 · 科希马副专员官邸网球场焦土阵地 · IWM IND3483</div></div><div class="gal-card" data-asset="p06_kohima_hill.jpg" data-cat="burma"><img alt="1944年4–5月 · 科希马兵营山（Garrison Hill）反攻阵地 · IWM IND3698" data-caption="1944年4–5月 · 科希马兵营山（Garrison Hill）反攻阵地 · IWM IND3698（IWM IND3698）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年4–5月 · 科希马兵营山（Garrison Hill）反攻阵地 · IWM IND3698</div></div><div class="gal-card" data-asset="p07_lee_tanks.jpg" data-cat="burma"><img alt="1944年4–6月 · M3 格兰特/李坦克协同廓尔喀步兵仰攻清剿 · IWM" data-caption="1944年4–6月 · M3 格兰特/李坦克协同廓尔喀步兵仰攻清剿 · IWM（IWM）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年4–6月 · M3 格兰特/李坦克协同廓尔喀步兵仰攻清剿 · IWM</div></div><div class="gal-card" data-asset="p07_supply_drop.jpg" data-cat="burma"><img alt="1944年4–6月 · “耐力行动”86天大空运：19,000吨物资维持15万守军 · IWM CI602" data-caption="1944年4–6月 · “耐力行动”86天大空运：19,000吨物资维持15万守军 · IWM CI602（IWM CI602）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年4–6月 · “耐力行动”86天大空运：19,000吨物资维持15万守军 · IWM CI602</div></div><div class="gal-card" data-asset="p08_linkup.jpg" data-cat="burma"><img alt="1944年6月22日 · 英第2师与印第5师在109英里碑胜利会师 · IWM" data-caption="1944年6月22日 · 英第2师与印第5师在109英里碑胜利会师 · IWM（IWM）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年6月22日 · 英第2师与印第5师在109英里碑胜利会师 · IWM</div></div><div class="gal-card" data-asset="p08_ordnance.jpg" data-cat="burma"><img alt="1944年夏 · 印军与廓尔喀士兵检视缴获的日军遗弃重炮 · IWM" data-caption="1944年夏 · 印军与廓尔喀士兵检视缴获的日军遗弃重炮 · IWM（IWM）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[印缅战场档案]</span> 1944年夏 · 印军与廓尔喀士兵检视缴获的日军遗弃重炮 · IWM</div></div><div class="gal-card" data-asset="map_pacific_1943_44.jpg" data-cat="historical_map"><img alt="1943–1944年太平洋战区盟军双轴跳岛作战总图：中太平洋与西南太平洋钳形推进，意在切断日本本土与东南亚海上命脉" data-caption="1943–1944年太平洋战区盟军双轴跳岛作战总图：中太平洋与西南太平洋钳形推进，意在切断日本本土与东南亚海上命脉（WWII Theater Map / Wikimedia Commons）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1943–1944年太平洋战区盟军双轴跳岛作战总图：中太平洋与西南太平洋钳形推进，意在切断日本本土与东南亚海上命脉</div></div><div class="gal-card" data-asset="map_pacific_atlas_1944.jpg" data-cat="historical_map"><img alt="1944年5月15日太平洋与亚洲全战区战线总图（恰值远征军强渡怒江、英帕尔科希马血战与豫湘桂一号作战同步引爆之际）" data-caption="1944年5月15日太平洋与亚洲全战区战线总图（恰值远征军强渡怒江、英帕尔科希马血战与豫湘桂一号作战同步引爆之际）（WWII Battlefront Atlas (May 1944)）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年5月15日太平洋与亚洲全战区战线总图（恰值远征军强渡怒江、英帕尔科希马血战与豫湘桂一号作战同步引爆之际）</div></div><div class="gal-card" data-asset="map_ichigo_1944.jpg" data-cat="historical_map"><img alt="1944年4月日军“一号作战”（豫湘桂大陆交通线计划）态势图：海上生命线遭美军绞杀后，日本陆军孤注一掷打通陆路走廊（US Army CMH）" data-caption="1944年4月日军“一号作战”（豫湘桂大陆交通线计划）态势图：海上生命线遭美军绞杀后，日本陆军孤注一掷打通陆路走廊（US Army CMH）（US Army CMH / Public Domain）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年4月日军“一号作战”（豫湘桂大陆交通线计划）态势图：海上生命线遭美军绞杀后，日本陆军孤注一掷打通陆路走廊（US Army CMH）</div></div><div class="gal-card" data-asset="map_op_thursday.jpg" data-cat="historical_map"><img alt="1944年3月“星期四行动”历史军事图：标注越过钦敦江的“百老汇”“白城”“皮卡迪利”空降场与缅北铁路断口（英国官方战史）" data-caption="1944年3月“星期四行动”历史军事图：标注越过钦敦江的“百老汇”“白城”“皮卡迪利”空降场与缅北铁路断口（英国官方战史）（RAF / Official History Archive）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年3月“星期四行动”历史军事图：标注越过钦敦江的“百老汇”“白城”“皮卡迪利”空降场与缅北铁路断口（英国官方战史）</div></div><div class="gal-card" data-asset="map_imphal_topo_1944.jpg" data-cat="historical_map"><img alt="1944年美英联军 1:253,440 军用地形图（83-H 英帕尔幅）：详绘英帕尔盆地、比申普尔、提丁南路、帕勒尔机场、申南鞍部与桑沙克高脊" data-caption="1944年美英联军 1:253,440 军用地形图（83-H 英帕尔幅）：详绘英帕尔盆地、比申普尔、提丁南路、帕勒尔机场、申南鞍部与桑沙克高脊（US Army Map Service / Survey of India 1944）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年美英联军 1:253,440 军用地形图（83-H 英帕尔幅）：详绘英帕尔盆地、比申普尔、提丁南路、帕勒尔机场、申南鞍部与桑沙克高脊</div></div><div class="gal-card" data-asset="map_kohima_ridge.jpg" data-cat="historical_map"><img alt="1944年4月科希马山脊战术地图：标明兵营山（Garrison Hill）、副专员官邸网球场、夏屋山、监狱山与通往迪马普尔的狭隘垭口" data-caption="1944年4月科希马山脊战术地图：标明兵营山（Garrison Hill）、副专员官邸网球场、夏屋山、监狱山与通往迪马普尔的狭隘垭口（Official Kohima Battlefield Map）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年4月科希马山脊战术地图：标明兵营山（Garrison Hill）、副专员官邸网球场、夏屋山、监狱山与通往迪马普尔的狭隘垭口</div></div><div class="gal-card" data-asset="map_lungling_ams.jpg" data-cat="historical_map"><img alt="美国陆军制图局（AMS）1:250,000 龙陵幅军用地形图（NG 47-14）：精确刻画怒江峡谷、惠通桥、松山、龙陵、高黎贡山与腾冲地形等高线" data-caption="美国陆军制图局（AMS）1:250,000 龙陵幅军用地形图（NG 47-14）：精确刻画怒江峡谷、惠通桥、松山、龙陵、高黎贡山与腾冲地形等高线（US Army Map Service (AMS NG 47-14)）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 美国陆军制图局（AMS）1:250,000 龙陵幅军用地形图（NG 47-14）：精确刻画怒江峡谷、惠通桥、松山、龙陵、高黎贡山与腾冲地形等高线</div></div><div class="gal-card" data-asset="map_burma_ledo_44_45.jpg" data-cat="historical_map"><img alt="1944–1945年雷多（中印）公路与滇缅公路贯通军事路线图：标示阿萨姆雷多、密支那、八莫、南坎、芒友至畹町—昆明的通道衔接" data-caption="1944–1945年雷多（中印）公路与滇缅公路贯通军事路线图：标示阿萨姆雷多、密支那、八莫、南坎、芒友至畹町—昆明的通道衔接（US Army CBI Historical Map）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944–1945年雷多（中印）公路与滇缅公路贯通军事路线图：标示阿萨姆雷多、密支那、八莫、南坎、芒友至畹町—昆明的通道衔接</div></div><div class="gal-card" data-asset="ph_stilwell_sun_map.jpg" data-cat="yunnan"><img alt="1944年3月29日缅北前线，史迪威与新38师师长孙立人围着军用地图研判战局——此时科希马危机已然爆发（NARA SC 190517）" data-caption="1944年3月29日缅北前线，史迪威与新38师师长孙立人围着军用地图研判战局——此时科希马危机已然爆发（NARA SC 190517）（NARA US Signal Corps）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[滇西与通道档案]</span> 1944年3月29日缅北前线，史迪威与新38师师长孙立人围着军用地图研判战局——此时科希马危机已然爆发（NARA SC 190517）</div></div><div class="gal-card" data-asset="map_arakan_usma_1944.jpg" data-cat="historical_map"><img alt="1944年2月若开“后勤堡垒战”（辛泽亚 / 雅格道克山口）西点军校军史局部详图：清晰标出日军第55师团迂回包抄与印第7、5师反围剿箭头（USMA Map 41 详图）" data-caption="1944年2月若开“后勤堡垒战”（辛泽亚 / 雅格道克山口）西点军校军史局部详图：清晰标出日军第55师团迂回包抄与印第7、5师反围剿箭头（USMA Map 41 详图）（USMA West Point Map 41 Inset）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年2月若开“后勤堡垒战”（辛泽亚 / 雅格道克山口）西点军校军史局部详图：清晰标出日军第55师团迂回包抄与印第7、5师反围剿箭头（USMA Map 41 详图）</div></div><div class="gal-card" data-asset="map_imphal_usma_1944.jpg" data-cat="historical_map"><img alt="1944年3–5月英帕尔盆地决战西点军校军史局部详图：清晰呈现提丁、塔穆—申南、桑沙克、农西古姆与英帕尔周边各师态势（USMA Map 41 详图）" data-caption="1944年3–5月英帕尔盆地决战西点军校军史局部详图：清晰呈现提丁、塔穆—申南、桑沙克、农西古姆与英帕尔周边各师态势（USMA Map 41 详图）（USMA West Point Map 41 Inset）"/><div class="gc-cap"><span style="color:#E90606;font-family:var(--mono);font-size:11px;">[历史军事地图]</span> 1944年3–5月英帕尔盆地决战西点军校军史局部详图：清晰呈现提丁、塔穆—申南、桑沙克、农西古姆与英帕尔周边各师态势（USMA Map 41 详图）</div></div>
+      </div>
+    </div>
+
+    <div style="border-top:2px solid #353B48;padding-top:20px;">
+      <div class="kicker">BIBLIOGRAPHY &amp; ARCHIVE ROLL · 本刊权威文献与战地地图典藏索引</div>
+      <div class="grid-3col" style="font-family:var(--sans);font-size:12.8px;line-height:1.65;color:#CFC9BD;">
+        <div>
+          <h4 style="color:#FFF;margin:0 0 8px;">一、中文专著与一手田野档案</h4>
+          <ul style="padding-left:16px;margin:0;">
+            <li>余戈：《滇西抗战三部曲》（《1944：松山战役笔记》增订本、《1944：腾冲之围》、《1944：龙陵会战》），三联书店。</li>
+            <li>章东磐：《父亲的战场：中国远征军滇西抗战田野调查笔记》（云盘 MOBI 为部分篇章残本，待补核《滇缅路》原页）。</li>
+            <li>齐锡生：《剑拔弩张的盟友：太平洋战争期间的中美军事合作关系（1941–1945）》。</li>
+            <li>郭岱君主编：《重探抗战史（一/二/三）》，联经出版（卷二第5章滇缅战略与海空权争执档案）。</li>
+            <li>李根源《告滇西父老书》摘录、2026年11月滇西考察4张学术脑图、66段口述转写与50张史迪威公路博物馆藏品照。</li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color:#FFF;margin:0 0 8px;">二、英文官方战史与学术公报</h4>
+          <ul style="padding-left:16px;margin:0;">
+            <li>Maj-Gen S. Woodburn Kirby: The War Against Japan, Vol. III: The Decisive Battles (HMSO British Official History).</li>
+            <li>Field Marshal Sir William Slim: Defeat into Victory (Cassell / Pan Books).</li>
+            <li>NDU Press Joint Force Quarterly 109 (2023): Operation Thursday &amp; Deep Air-Land Integration.</li>
+            <li>Air University Journal of Indo-Pacific Affairs (JIPA, 2020): Operation Stamina &amp; Admin Box Aerial Resupply.</li>
+            <li>National Army Museum (NAM) &amp; Kohima Museum Day-by-Day Chronicle / CWGC Registry.</li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color:#FFF;margin:0 0 8px;">三、十八幅二战军事地图与战地原照来源</h4>
+          <ul style="padding-left:16px;margin:0;">
+            <li>U.S. Military Academy (USMA West Point) Dept. of History Atlases (Maps 40, 41, 42 及 Arakan/Imphal 详图)。</li>
+            <li>U.S. Army Map Service (AMS NG 47-14 龙陵幅 1:250,000、Survey of India 83-H 英帕尔幅 1:253,440)。</li>
+            <li>U.S. Army Center of Military History (CMH): Operation Ichi-Go &amp; The Salween Campaign 双幅态势图；英国皇家空军档案（RAF-3-15-2、Operation Thursday、Sketch 10 Kohima Ridge）。</li>
+            <li>Imperial War Museum (IWM London) 与 U.S. National Archives (NARA Signal Corps SC 193045-S, SC 190517, SC 374713, SC 201565, SC 201567)。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;padding:14px 18px;border:1px solid #353B48;background:#0D0F13;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <span style="background:var(--time-red);color:#FFF;font-family:'Georgia',serif;font-weight:900;padding:2px 8px;letter-spacing:1.5px;margin-right:10px;">EIDOS</span>
+        <span style="font-family:var(--sans);font-size:13px;color:#E5E0D5;">SPECIAL DOUBLE ISSUE · 1944 印缅与滇西战局战地通讯电子杂志（18幅二战军事原图 × 24帧战地档案照）</span>
+      </div>
+      <div style="font-family:var(--mono);font-size:12px;color:var(--dark-muted);">COMPILED DEC 2026 · ZERO EXTERNAL DEPS · ZERO ITALICS · PRESS CTRL+P FOR PDF</div>
+    </div>
+
+    <div class="folio-bottom">
+      <span>EIDOS HISTORICAL SERIES · DISPATCH 10 &amp; BACK COVER COLOPHON</span>
+      <span>P.24 · FINIS</span>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="档案高清灯箱">
+    <div class="lb-topbar">
+      <span id="lbCounter">档案图版 1 / 42</span>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="lb-btn" id="lbPrev">← 上一帧</button>
+        <button type="button" class="lb-btn" id="lbNext">下一帧 →</button>
+        <button type="button" class="lb-btn" id="lbZoom">放大 / 还原</button>
+        <button type="button" class="lb-btn" id="lbClose">关闭 ✕</button>
+      </div>
+    </div>
+    <div class="lb-stage"><img id="lbImg" src="" alt="" /></div>
+    <div class="lb-caption" id="lbCap"></div>
+  </div>
+
+  <script>
+(function () {
+  if (/MicroMessenger/i.test(navigator.userAgent || '')) {
+    document.documentElement.classList.add('is-wechat');
+  }
+  const spreads = Array.from(document.querySelectorAll('.spread'));
+  const tocDrawer = document.getElementById('tocDrawer');
+  const tocBackdrop = document.getElementById('tocBackdrop');
+  const tocList = document.getElementById('tocList');
+  const topProgress = document.getElementById('topProgress');
+  const pageReadout = document.getElementById('pageReadout');
+  const btnMode = document.getElementById('btnMode');
+  const btnPrev = document.getElementById('btnPrev');
+  const btnNext = document.getElementById('btnNext');
+  const flipStatus = document.getElementById('flipStatus');
+  const lbEl = document.querySelector('.lightbox');
+  const lbImgEl = document.querySelector('.lb-stage img');
+  const magWrap = document.querySelector('.magazine-wrap');
+
+  let flipMode = false;
+  let currentIdx = 0;
+
+  function syncModalLock() {
+    const anyOpen = tocDrawer.classList.contains('open') || (lbEl && lbEl.classList.contains('open'));
+    document.body.classList.toggle('modal-open', Boolean(anyOpen));
+  }
+  if (lbEl && typeof MutationObserver !== 'undefined') {
+    new MutationObserver(syncModalLock).observe(lbEl, { attributes: true, attributeFilter: ['class'] });
+  }
+
+  // Build TOC drawer entries from spreads
+  spreads.forEach((sp, i) => {
+    const title = sp.dataset.title || ('Spread ' + (i + 1));
+    const pageTag = sp.dataset.page || ('P.' + String(i + 1).padStart(2, '0'));
+    const btn = document.createElement('button');
+    btn.className = 'toc-item' + (i === 0 ? ' current' : '');
+    btn.innerHTML = `<span class="ti-num">${pageTag}</span><span class="ti-title">${title}</span>`;
+    btn.addEventListener('click', () => {
+      closeDrawer();
+      jumpToSpread(i);
+    });
+    tocList.appendChild(btn);
+  });
+
+  function updateUI() {
+    spreads.forEach((sp, idx) => sp.classList.toggle('is-active', idx === currentIdx));
+    const cur = spreads[currentIdx];
+    const ptag = cur ? (cur.dataset.page || '') : '';
+    pageReadout.textContent = `${ptag} (${currentIdx + 1}/${spreads.length})`;
+    flipStatus.textContent = `当前版面：${ptag} · ${cur ? cur.dataset.title : ''}`;
+    btnPrev.disabled = currentIdx === 0;
+    btnNext.disabled = currentIdx === spreads.length - 1;
+    Array.from(tocList.children).forEach((el, idx) => el.classList.toggle('current', idx === currentIdx));
+    if (flipMode) {
+      topProgress.style.width = `${((currentIdx + 1) / spreads.length) * 100}%`;
+    }
+  }
+
+  function jumpToSpread(idx) {
+    currentIdx = Math.max(0, Math.min(spreads.length - 1, idx));
+    updateUI();
+    if (flipMode) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      spreads[currentIdx].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  function openDrawer() {
+    tocDrawer.classList.add('open');
+    tocBackdrop.classList.add('open');
+    syncModalLock();
+  }
+  function closeDrawer() {
+    tocDrawer.classList.remove('open');
+    tocBackdrop.classList.remove('open');
+    syncModalLock();
+  }
+
+  document.getElementById('btnToc').addEventListener('click', openDrawer);
+  document.getElementById('btnTocClose').addEventListener('click', closeDrawer);
+  tocBackdrop.addEventListener('click', closeDrawer);
+
+  // Anchor links inside spread 02 TOC
+  document.querySelectorAll('[data-jump-spread]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      jumpToSpread(parseInt(a.dataset.jumpSpread, 10));
+    });
+  });
+
+  btnMode.addEventListener('click', () => {
+    flipMode = !flipMode;
+    document.body.classList.toggle('flip-mode', flipMode);
+    btnMode.classList.toggle('active', flipMode);
+    btnMode.textContent = flipMode ? '长卷阅读模式' : '翻页浏览模式';
+    updateUI();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  btnPrev.addEventListener('click', () => jumpToSpread(currentIdx - 1));
+  btnNext.addEventListener('click', () => jumpToSpread(currentIdx + 1));
+
+  // Touch swipe in Flip Mode & Lightbox for iOS Safari / WeChat mobile
+  if (magWrap) {
+    let sx = 0, sy = 0;
+    magWrap.addEventListener('touchstart', (e) => {
+      if (!flipMode || e.touches.length !== 1) return;
+      sx = e.touches[0].clientX;
+      sy = e.touches[0].clientY;
+    }, { passive: true });
+    magWrap.addEventListener('touchend', (e) => {
+      if (!flipMode || !sx || document.body.classList.contains('modal-open') || e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - sx;
+      const dy = e.changedTouches[0].clientY - sy;
+      sx = 0; sy = 0;
+      if (Math.abs(dx) >= 56 && Math.abs(dy) < 42 && Math.abs(dx) > Math.abs(dy) * 1.35) {
+        if (dx < 0 && currentIdx < spreads.length - 1) jumpToSpread(currentIdx + 1);
+        else if (dx > 0 && currentIdx > 0) jumpToSpread(currentIdx - 1);
+      }
+    }, { passive: true });
+  }
+  if (lbEl) {
+    let lx = 0, ly = 0;
+    lbEl.addEventListener('touchstart', (e) => {
+      if (!lbEl.classList.contains('open') || e.touches.length !== 1) return;
+      lx = e.touches[0].clientX;
+      ly = e.touches[0].clientY;
+    }, { passive: true });
+    lbEl.addEventListener('touchend', (e) => {
+      if (!lbEl.classList.contains('open') || !lx || e.changedTouches.length !== 1) return;
+      if (lbImgEl && lbImgEl.classList.contains('zoomed')) { lx = 0; ly = 0; return; }
+      const dx = e.changedTouches[0].clientX - lx;
+      const dy = e.changedTouches[0].clientY - ly;
+      lx = 0; ly = 0;
+      if (Math.abs(dx) >= 56 && Math.abs(dy) < 42 && Math.abs(dx) > Math.abs(dy) * 1.35) {
+        const navBtn = document.getElementById(dx < 0 ? 'lbNext' : 'lbPrev');
+        if (navBtn) navBtn.click();
+      }
+    }, { passive: true });
+  }
+
+  document.getElementById('btnPrint').addEventListener('click', () => window.print());
+
+  // Scroll tracking in scroll mode
+  window.addEventListener('scroll', () => {
+    if (flipMode) return;
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+    topProgress.style.width = pct.toFixed(1) + '%';
+    const mid = window.innerHeight * 0.35;
+    for (let i = spreads.length - 1; i >= 0; i--) {
+      if (spreads[i].getBoundingClientRect().top <= mid) {
+        if (currentIdx !== i) {
+          currentIdx = i;
+          const ptag = spreads[i].dataset.page || '';
+          pageReadout.textContent = `${ptag} (${i + 1}/${spreads.length})`;
+          Array.from(tocList.children).forEach((el, idx) => el.classList.toggle('current', idx === i));
+        }
+        break;
+      }
+    }
+  }, { passive: true });
+
+  // Build Spread 12 gallery from primary spread assets cleanly (no base64 duplication!)
+  const assetSources = {};
+  document.querySelectorAll('img[data-asset]').forEach(img => {
+    const key = img.dataset.asset;
+    if (key && img.src && !assetSources[key]) {
+      assetSources[key] = img.src;
+    }
+  });
+  document.querySelectorAll('#archiveGallery .gal-card').forEach(card => {
+    const key = card.dataset.asset;
+    const im = card.querySelector('img');
+    if (im && assetSources[key]) {
+      im.src = assetSources[key];
+    }
+  });
+
+  // Spread 12 category filter
+  document.querySelectorAll('.filter-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const cat = tab.dataset.cat;
+      document.querySelectorAll('#archiveGallery .gal-card').forEach(card => {
+        const show = (cat === 'all' || card.dataset.cat === cat);
+        card.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  // ---------- ARCHIVAL LIGHTBOX ----------
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  const lbCounter = document.getElementById('lbCounter');
+  let galleryItems = [];
+  let lbIdx = 0;
+
+  function collectItems() {
+    const seen = new Set();
+    galleryItems = [];
+    document.querySelectorAll('img[data-asset], #archiveGallery .gal-card img').forEach(im => {
+      const k = im.dataset.asset || im.closest('.gal-card')?.dataset.asset || im.alt;
+      if (!im.src || seen.has(k)) return;
+      seen.add(k);
+      const fig = im.closest('figure');
+      const cap = im.dataset.caption || (fig ? fig.querySelector('figcaption')?.innerText : im.alt) || '';
+      galleryItems.push({ src: im.src, caption: cap });
+    });
+  }
+
+  function showLightbox(idx) {
+    if (!galleryItems.length) collectItems();
+    lbIdx = (idx + galleryItems.length) % galleryItems.length;
+    const item = galleryItems[lbIdx];
+    lbImg.classList.remove('zoomed');
+    if (lbImg.parentElement) lbImg.parentElement.scrollTo(0, 0);
+    lbImg.src = item.src;
+    lbCap.textContent = item.caption;
+    lbCounter.textContent = `档案图版 ${lbIdx + 1} / ${galleryItems.length}`;
+    lightbox.classList.add('open');
+  }
+
+  document.addEventListener('click', (e) => {
+    const targetImg = e.target.closest('figure.arch-fig img, img.cover-photo, .cmd-card img, #archiveGallery .gal-card');
+    if (!targetImg) return;
+    const im = targetImg.tagName === 'IMG' ? targetImg : targetImg.querySelector('img');
+    if (!im || !im.src) return;
+    collectItems();
+    const idx = galleryItems.findIndex(x => x.src === im.src);
+    showLightbox(idx >= 0 ? idx : 0);
+  });
+
+  document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+  document.getElementById('lbPrev').addEventListener('click', () => showLightbox(lbIdx - 1));
+  document.getElementById('lbNext').addEventListener('click', () => showLightbox(lbIdx + 1));
+  document.getElementById('lbZoom').addEventListener('click', () => lbImg.classList.toggle('zoomed'));
+  lbImg.addEventListener('click', () => lbImg.classList.toggle('zoomed'));
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) lightbox.classList.remove('open');
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (lightbox.classList.contains('open')) {
+      if (e.key === 'Escape') lightbox.classList.remove('open');
+      else if (e.key === 'ArrowLeft') showLightbox(lbIdx - 1);
+      else if (e.key === 'ArrowRight') showLightbox(lbIdx + 1);
+      return;
+    }
+    if (flipMode) {
+      if (e.key === 'ArrowLeft' && currentIdx > 0) jumpToSpread(currentIdx - 1);
+      else if (e.key === 'ArrowRight' && currentIdx < spreads.length - 1) jumpToSpread(currentIdx + 1);
+    }
+  });
+
+  updateUI();
+})();
+</script>
+</body>
+</html>
